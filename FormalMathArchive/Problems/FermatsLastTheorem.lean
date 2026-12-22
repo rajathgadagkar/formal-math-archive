@@ -23,7 +23,7 @@ def FermatsLastTheorem : Prop :=
 
 /-- Helper: any positive natural number raised to any natural power is positive. -/
 theorem pos_pow {a : Nat} (ha : 0 < a) : ∀ k : Nat, 0 < a ^ k
-  | 0 => by decide
+  | 0 => by simp
   | k + 1 => Nat.mul_pos (pos_pow ha k) ha
 
 /-- Exponent-divisibility reduction: if Fermat's Last Theorem holds for `d`

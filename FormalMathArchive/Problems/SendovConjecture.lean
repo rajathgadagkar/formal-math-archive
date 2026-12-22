@@ -43,10 +43,12 @@ theorem sq_nonneg (a : Int) : 0 ≤ a * a := by
 theorem sq_sub_le_two_sq (a b : Int) :
     (b - a) * (b - a) ≤ 2 * (a * a) + 2 * (b * b) := by
   have hnn : 0 ≤ (a + b) * (a + b) := sq_nonneg (a + b)
-  have h1 : (a + b) * (a + b) = a * a + a * b + (b * a + b * b) := by
+  have h1 : (a + b) * (a + b) = a * a + a * b + b * a + b * b := by
     simp only [Int.add_mul, Int.mul_add]
-  have h2 : (b - a) * (b - a) = b * b - b * a - (a * b - a * a) := by
+    omega
+  have h2 : (b - a) * (b - a) = b * b - b * a - a * b + a * a := by
     simp only [Int.sub_mul, Int.mul_sub]
+    omega
   have hcomm : b * a = a * b := Int.mul_comm b a
   omega
 

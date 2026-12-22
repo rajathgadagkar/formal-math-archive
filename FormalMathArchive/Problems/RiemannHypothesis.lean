@@ -49,14 +49,14 @@ theorem reflect_reflect (p : CriticalPoint) : reflect (reflect p) = p := by
 /-- Reflection preserves membership in the critical strip `0 < Re(s) < 1`. -/
 theorem reflect_mem_criticalStrip {p : CriticalPoint} (h : inCriticalStrip p) :
     inCriticalStrip (reflect p) := by
-  unfold inCriticalStrip reflect at *
+  simp only [inCriticalStrip, reflect] at *
   omega
 
 /-- The real part of `reflect p` equals the real part of `p` if and only if
     `p` lies on the critical line `Re(s) = 1/2`. -/
 theorem reflect_re_eq_iff_onCriticalLine (p : CriticalPoint) :
     (reflect p).reNum = p.reNum ↔ onCriticalLine p := by
-  unfold reflect onCriticalLine
+  simp only [reflect, onCriticalLine]
   omega
 
 /-- Any point off the critical line has a strictly distinct reflected real part. -/
