@@ -6,14 +6,19 @@ To keep this Git repository lightweight, fast to clone, and easy to build in CI,
 - Lean 4 source files (`FormalMathArchive/**/*.lean`)
 - Verification scripts and GitHub Actions workflows
 
-## What Belongs in the Google Drive Companion Archive?
+## Companion Google Drive Archive (5 TB)
 
-The maintainer maintains a dedicated **Google Drive Archive (5 TB)** for large companion artifacts that do not belong in Git:
+The maintainer hosts a dedicated **Google Drive Archive** for large companion artifacts that do not belong in Git:
 
-1. **Full Preprints & Monographs (PDF)** — Multi-hundred-page papers (e.g., 166-page Navier–Stokes manuscripts, 896-page BSD manuscripts, historical monographs).
-2. **Massive Proof Snapshots & Export Bundles** — Multi-million-line Lean 4 proof archives, kernel export files, and compressed `.tar.zst` bundles.
-3. **Precompiled `.olean` Caches & Build Artifacts** — Archived verification snapshots for reproducibility across Lean 4 toolchain versions.
-4. **Computational Witnesses & Datasets** — Large polynomial counterexamples, SAT solver certificates, or tensor decomposition tables.
+| Folder | Purpose | Google Drive Link |
+| :--- | :--- | :--- |
+| **`formal-math-archive/`** *(root)* | Top-level archive directory | [Open Folder](https://drive.google.com/drive/folders/179yGy_-nh83bXBH1BDbGUqz1VMpZB5fv) |
+| **`papers/`** | Full preprints, monographs, and PDF manuscripts | [Open Folder](https://drive.google.com/drive/folders/1vf5L9vO9lnH2GbAWf30PZsgFdjwtPnwq) |
+| **`lean-bundles/`** | Multi-million-line Lean 4 proof exports & `.tar.zst` bundles | [Open Folder](https://drive.google.com/drive/folders/1hJZztsnf6FJmJlVGUDB4lI2l1fME06k-) |
+| **`verification-logs/`** | Independent kernel replay & `#print axioms` audit transcripts | [Open Folder](https://drive.google.com/drive/folders/1fj8lV5s02m4pCoKY73N2q2xdQ4Zyp2Uy) |
+| **`datasets/`** | Polynomial counterexamples, SAT certificates, & tensor tables | [Open Folder](https://drive.google.com/drive/folders/1a0EPF7qUHHSr9V-DYSUYyjBPewOiJBaa) |
+
+*(Note: Folders are private to the maintainer by default; individual verified artifacts are shared read-only as they are audited and linked from problem dossiers.)*
 
 ## How to Link External Assets
 
@@ -25,4 +30,4 @@ When linking a Google Drive artifact from a problem's `README.md` or `metadata.j
 
 ## Cloud Verification (Zero Local Disk Footprint)
 
-All Lean 4 compilation and axiom verification for this repository runs automatically in **GitHub Actions** (`.github/workflows/lean-verify.yml`) using precompiled Mathlib caches (`lake exe cache get`), requiring zero local disk space for contributors or maintainers working on storage-constrained machines.
+All Lean 4 compilation and verification for this repository runs automatically in **GitHub Actions** (`.github/workflows/lean-verify.yml`), requiring zero local disk space for contributors or maintainers working on storage-constrained machines.

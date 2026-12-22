@@ -7,10 +7,14 @@ pp.unicode.fun = true
 autoImplicit = false
 relaxedAutoImplicit = false
 
-[[require]]
-name = "mathlib"
-scope = "leanprover-community"
-version = "v4.36.0"
+# All current modules in FormalMathArchive/ compile directly against Lean 4 core
+# for fast, zero-cache CI verification. When adding Mathlib-dependent proofs,
+# uncomment the block below and run `lake update && lake exe cache get`:
+#
+# [[require]]
+# name = "mathlib"
+# scope = "leanprover-community"
+# version = "v4.37.1"
 
 [[lean_lib]]
 name = "FormalMathArchive"

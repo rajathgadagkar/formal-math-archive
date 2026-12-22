@@ -3,3 +3,8 @@ import FormalMathArchive.Problems.FermatsLastTheorem
 import FormalMathArchive.Problems.JacobianConjecture
 import FormalMathArchive.Problems.CapSetProblem
 import FormalMathArchive.Problems.PvsNP
+import FormalMathArchive.Problems.SendovConjecture
+import FormalMathArchive.Problems.ErdosUnitDistance
+import FormalMathArchive.Problems.MatrixMultiplication
+import FormalMathArchive.Problems.ExponentialTimeHypothesis
+import FormalMathArchive.Problems.VPvsVNP

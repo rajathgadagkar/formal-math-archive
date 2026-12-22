@@ -100,9 +100,10 @@
       "field": "Complex Analysis",
       "year_posed": 1958,
       "math_status": "Proved",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": true,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.SendovConjecture",
       "summary": "For a complex polynomial of degree >= 2 with all roots in the closed unit disk, every root has a critical point within distance 1. Proved and formalized in Lean 4 in August 2026."
     },
     {
@@ -123,9 +124,10 @@
       "field": "Discrete Geometry",
       "year_posed": 1946,
       "math_status": "Disproved",
-      "lean_status": "In Progress",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.ErdosUnitDistance",
       "summary": "Conjectured O(n^(1 + C / log log n)) unit-distance pairs among n planar points. Disproved in May 2026 using infinite unramified towers of totally real number fields achieving n^(1 + delta); Lean 4 formalization underway."
     },
     {
@@ -190,9 +192,10 @@
       "field": "Theoretical Computer Science",
       "year_posed": 1999,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.ExponentialTimeHypothesis",
       "summary": "Conjectured that 3-SAT cannot be solved in sub-exponential 2^(o(n)) time. Deterministic 2^(o(n)) algorithms for 3-SAT and #3-SAT with Lean 4 formalizations claimed in October 2026; under active community review."
     },
     {
@@ -201,9 +204,10 @@
       "field": "Theoretical Computer Science",
       "year_posed": 1979,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.VPvsVNP",
       "summary": "Valiant's algebraic analogue of P vs NP asking whether the permanent has polynomial-size arithmetic circuits. Superpolynomial lower bounds (VP != VNP outside char 2) and Lean 4 formalizations claimed in November 2026; under review."
     },
     {
@@ -212,9 +216,10 @@
       "field": "Theoretical Computer Science",
       "year_posed": 1969,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": true,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.MatrixMultiplication",
       "summary": "Determine the infimum exponent omega for multiplying n x n matrices. Matching lower-bound proof establishing omega = 9/4 for division-free arithmetic circuits over arbitrary fields released with Lean 4 verification in late 2026."
     }
   ]

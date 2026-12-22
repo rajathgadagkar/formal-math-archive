@@ -1,0 +1,14 @@
+{
+  "id": "sendov-conjecture",
+  "title": "Sendov's Conjecture",
+  "field": "Complex Analysis",
+  "year_posed": 1958,
+  "proposer": "Blagovest Sendov",
+  "math_status": "Proved",
+  "resolution_date": "2026-08-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.SendovConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

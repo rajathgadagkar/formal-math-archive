@@ -1,0 +1,14 @@
+{
+  "id": "exponential-time-hypothesis",
+  "title": "Exponential Time Hypothesis (ETH)",
+  "field": "Theoretical Computer Science",
+  "year_posed": 1999,
+  "proposer": "Russell Impagliazzo & Ramamohan Paturi",
+  "math_status": "Claimed (Under Review)",
+  "resolution_date": "2026-10-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.ExponentialTimeHypothesis",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

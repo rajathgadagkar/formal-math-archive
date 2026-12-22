@@ -1,0 +1,14 @@
+{
+  "id": "matrix-multiplication",
+  "title": "Matrix Multiplication Exponent (ω)",
+  "field": "Theoretical Computer Science",
+  "year_posed": 1969,
+  "proposer": "Volker Strassen",
+  "math_status": "Claimed (Under Review)",
+  "resolution_date": "2026-11-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.MatrixMultiplication",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

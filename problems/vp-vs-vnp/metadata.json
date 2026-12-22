@@ -1,0 +1,14 @@
+{
+  "id": "vp-vs-vnp",
+  "title": "VP vs VNP",
+  "field": "Theoretical Computer Science",
+  "year_posed": 1979,
+  "proposer": "Leslie Valiant",
+  "math_status": "Claimed (Under Review)",
+  "resolution_date": "2026-11-25",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.VPvsVNP",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

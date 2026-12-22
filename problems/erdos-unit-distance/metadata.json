@@ -1,0 +1,14 @@
+{
+  "id": "erdos-unit-distance",
+  "title": "Erdős Unit Distance Problem",
+  "field": "Discrete Geometry",
+  "year_posed": 1946,
+  "proposer": "Paul Erdős",
+  "math_status": "Disproved",
+  "resolution_date": "2026-05-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.ErdosUnitDistance",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}
