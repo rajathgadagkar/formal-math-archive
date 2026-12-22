@@ -41,8 +41,8 @@ theorem reducible_trans {α : Type} (R : ReductionSystem α)
     {L1 L2 L3 : DecisionProblem α}
     (h12 : Reducible R L1 L2) (h23 : Reducible R L2 L3) :
     Reducible R L1 L3 := by
-  rcases h12 with ⟨f, hf, hiff1⟩
-  rcases h23 with ⟨g, hg, hiff2⟩
+  let ⟨f, hf, hiff1⟩ := h12
+  let ⟨g, hg, hiff2⟩ := h23
   exact ⟨fun x => g (f x), R.comp_poly hf hg, fun x => (hiff1 x).trans (hiff2 (f x))⟩
 
 /-- A problem `L` is `C`-hard if every problem in `C` reduces to `L`. -/

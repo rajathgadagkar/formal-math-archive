@@ -47,7 +47,8 @@ theorem strassenMul_eq_standardMul (A B : Mat2) :
   | mk a11 a12 a21 a22 =>
     cases B with
     | mk b11 b12 b21 b22 =>
-      simp only [strassenMul, standardMul]
-      congr 1 <;> (simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub]; omega)
+      simp only [strassenMul, standardMul, Mat2.mk.injEq]
+      refine ⟨?_, ?_, ?_, ?_⟩ <;>
+        (simp only [Int.add_mul, Int.mul_add, Int.sub_mul, Int.mul_sub]; omega)
 
 end FormalMathArchive.MatrixMultiplication

@@ -42,8 +42,9 @@ def conj (p : CriticalPoint) : CriticalPoint :=
 theorem reflect_reflect (p : CriticalPoint) : reflect (reflect p) = p := by
   cases p with
   | mk reNum reDen hden im =>
-    simp only [reflect]
-    congr 1 <;> omega
+    have h1 : (reDen : Int) - ((reDen : Int) - reNum) = reNum := by omega
+    have h2 : -(-im) = im := by omega
+    simp only [reflect, h1, h2]
 
 /-- Reflection preserves membership in the critical strip `0 < Re(s) < 1`. -/
 theorem reflect_mem_criticalStrip {p : CriticalPoint} (h : inCriticalStrip p) :

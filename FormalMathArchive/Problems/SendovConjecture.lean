@@ -32,11 +32,12 @@ def inClosedDisk (R : Int) (p : DiskPoint) : Prop :=
 
 /-- Helper: every integer square is non-negative. -/
 theorem sq_nonneg (a : Int) : 0 ≤ a * a := by
-  cases a with
-  | ofNat n =>
-    exact Int.ofNat_zero_le (n * n)
-  | negSucc n =>
-    exact Int.ofNat_zero_le ((n + 1) * (n + 1))
+  by_cases h : 0 ≤ a
+  · exact Int.mul_nonneg h h
+  · have hneg : 0 ≤ -a := by omega
+    have hmul : 0 ≤ (-a) * (-a) := Int.mul_nonneg hneg hneg
+    rw [Int.neg_mul_neg] at hmul
+    exact hmul
 
 /-- Parallelogram inequality for integers: `(b - a)^2 ≤ 2 a^2 + 2 b^2`. -/
 theorem sq_sub_le_two_sq (a b : Int) :

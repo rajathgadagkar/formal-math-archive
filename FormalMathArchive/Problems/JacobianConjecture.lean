@@ -14,6 +14,10 @@ All theorems in this file are completely proved without unproven placeholders.
 
 namespace FormalMathArchive.JacobianConjecture
 
+/-- Bijectivity of a function (self-contained in Lean 4 core). -/
+def IsBijective {α β : Type} (f : α → β) : Prop :=
+  (∀ x1 x2 : α, f x1 = f x2 → x1 = x2) ∧ (∀ y : β, ∃ x : α, f x = y)
+
 /-- An abstract category-like system of endomorphisms equipped with a
     multiplicative Jacobian determinant obeying the chain rule. -/
 structure DiffMapSystem (Map : Type) (Scalar : Type) where
@@ -46,7 +50,7 @@ def JacobianConjectureFor {Map Scalar : Type} (S : DiffMapSystem Map Scalar) : P
 theorem det_invertible_of_polyAutomorphism {Map Scalar : Type}
     (S : DiffMapSystem Map Scalar) {f : Map} (hf : IsPolyAutomorphism S f) :
     IsUnitScalar S (S.det f) := by
-  rcases hf with ⟨g, hgf, hfg⟩
+  let ⟨g, hgf, hfg⟩ := hf
   refine ⟨S.det g, ?_, ?_⟩
   · rw [← S.det_comp g f, hgf, S.det_id]
   · rw [← S.det_comp f g, hfg, S.det_id]
@@ -56,8 +60,8 @@ theorem polyAutomorphism_comp {Map Scalar : Type}
     (S : DiffMapSystem Map Scalar) {f g : Map}
     (hf : IsPolyAutomorphism S f) (hg : IsPolyAutomorphism S g) :
     IsPolyAutomorphism S (S.comp f g) := by
-  rcases hf with ⟨fInv, hfl, hfr⟩
-  rcases hg with ⟨gInv, hgl, hgr⟩
+  let ⟨fInv, hfl, hfr⟩ := hf
+  let ⟨gInv, hgl, hgr⟩ := hg
   refine ⟨S.comp gInv fInv, ?_, ?_⟩
   · calc
       S.comp (S.comp gInv fInv) (S.comp f g)
@@ -77,17 +81,17 @@ theorem polyAutomorphism_comp {Map Scalar : Type}
 /-- Dimension lifting: if `f : α → α` is not bijective, then extending `f` by
     the identity on any nonempty factor `β` yields a non-bijective map on `α × β`. -/
 theorem dimension_lifting_counterexample {α β : Type} (b0 : β)
-    {f : α → α} (hnot : ¬ Function.Bijective f) :
-    ¬ Function.Bijective (fun p : α × β => (f p.1, p.2)) := by
+    {f : α → α} (hnot : ¬ IsBijective f) :
+    ¬ IsBijective (fun p : α × β => (f p.1, p.2)) := by
   intro hbij
   apply hnot
   constructor
   · intro x1 x2 heq
     have hpair : (f x1, b0) = (f x2, b0) := congrArg (fun a => (a, b0)) heq
-    have hinj := hbij.1 hpair
+    have hinj := hbij.1 (x1, b0) (x2, b0) hpair
     exact congrArg Prod.fst hinj
   · intro y
-    rcases hbij.2 (y, b0) with ⟨⟨x, b⟩, hxy⟩
-    exact ⟨x, congrArg Prod.fst hxy⟩
+    let ⟨p, hxy⟩ := hbij.2 (y, b0)
+    exact ⟨p.1, congrArg Prod.fst hxy⟩
 
 end FormalMathArchive.JacobianConjecture

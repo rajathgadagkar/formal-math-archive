@@ -71,23 +71,23 @@ theorem dim1_cap_size_two :
     | inl hxy =>
       apply hxy
       funext i
-      have hi : i = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp i.isLt)
+      have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hxv, hyv]
     | inr hyz =>
       apply hyz
       funext i
-      have hi : i = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp i.isLt)
+      have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hyv, hzv]
   · cases hne with
     | inl hxy =>
       apply hxy
       funext i
-      have hi : i = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp i.isLt)
+      have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hxv, hyv]
     | inr hyz =>
       apply hyz
       funext i
-      have hi : i = ⟨0, by decide⟩ := Fin.ext (Nat.lt_one_iff.mp i.isLt)
+      have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hyv, hzv]
 
 /-- In dimension `n = 1`, the full space `F_3^1` (size 3) is NOT a cap set. -/

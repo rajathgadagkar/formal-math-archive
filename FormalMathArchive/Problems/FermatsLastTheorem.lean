@@ -30,7 +30,8 @@ theorem pos_pow {a : Nat} (ha : 0 < a) : ∀ k : Nat, 0 < a ^ k
     and `d ∣ n`, then it holds for `n`. -/
 theorem flt_of_dvd {d n : Nat} (hd : d ∣ n) (hflt : FermatsLastTheoremFor d) :
     FermatsLastTheoremFor n := by
-  rcases hd with ⟨k, rfl⟩
+  let ⟨k, hk⟩ := hd
+  subst hk
   intro a b c ha hb hc heq
   have h1 : (a ^ k) ^ d + (b ^ k) ^ d = (c ^ k) ^ d := by
     rw [← Nat.pow_mul, ← Nat.pow_mul, ← Nat.pow_mul, Nat.mul_comm k d]
