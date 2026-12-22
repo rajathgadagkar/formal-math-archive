@@ -1,0 +1,14 @@
+{
+  "id": "borsuk-conjecture",
+  "title": "Borsuk's Conjecture",
+  "field": "Discrete Geometry",
+  "year_posed": 1933,
+  "proposer": "Karol Borsuk",
+  "math_status": "Disproved",
+  "resolution_date": "1993-01-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.BorsukConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

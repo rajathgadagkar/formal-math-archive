@@ -1,0 +1,14 @@
+{
+  "id": "navier-stokes",
+  "title": "Navier–Stokes Existence and Smoothness",
+  "field": "Mathematical Physics",
+  "year_posed": 2000,
+  "proposer": "Charles Fefferman / Clay Mathematics Institute",
+  "math_status": "Claimed (Under Review)",
+  "resolution_date": "2026-09-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.NavierStokes",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

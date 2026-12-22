@@ -1,0 +1,14 @@
+{
+  "id": "kothe-conjecture",
+  "title": "Köthe Conjecture",
+  "field": "Algebra",
+  "year_posed": 1930,
+  "proposer": "Gottfried Köthe",
+  "math_status": "Open",
+  "resolution_date": null,
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.KotheConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

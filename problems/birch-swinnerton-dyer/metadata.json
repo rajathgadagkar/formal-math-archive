@@ -1,0 +1,14 @@
+{
+  "id": "birch-swinnerton-dyer",
+  "title": "Birch and Swinnerton-Dyer Conjecture",
+  "field": "Number Theory",
+  "year_posed": 1965,
+  "proposer": "Bryan Birch & Peter Swinnerton-Dyer",
+  "math_status": "Claimed (Under Review)",
+  "resolution_date": "2026-12-20",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.BirchSwinnertonDyer",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

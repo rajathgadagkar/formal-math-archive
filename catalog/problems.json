@@ -21,9 +21,10 @@
       "field": "Number Theory",
       "year_posed": 1914,
       "math_status": "Proved",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": true,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.QuasiRiemannHypothesis",
       "summary": "Existence of a zero-free half-plane Re(s) > theta with 1/2 <= theta < 1 for zeta(s) and L-functions; explored as stepping-stone formalizations (e.g., theta = 7/8, 11/12) and now superseded by the full RH proof."
     },
     {
@@ -44,9 +45,10 @@
       "field": "Number Theory",
       "year_posed": 1965,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.BirchSwinnertonDyer",
       "summary": "Relates the rank of an elliptic curve E(Q) to the order of vanishing of L(E, s) at s = 1. Rank-part proof and Lean 4 formalization claimed in December 2026; refined leading-coefficient formula and full peer review ongoing."
     },
     {
@@ -55,9 +57,10 @@
       "field": "Number Theory",
       "year_posed": 1985,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "In Progress",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.ABCConjecture",
       "summary": "For coprime positive integers a + b = c, c is bounded by K_eps * rad(abc)^(1 + eps). Disputed 2012 claim; new December 2026 explicit-bound preprint with partial Lean 4 formalization currently under review."
     },
     {
@@ -66,9 +69,10 @@
       "field": "Number Theory",
       "year_posed": 1937,
       "math_status": "Open",
-      "lean_status": "Not Started",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.CollatzConjecture",
       "summary": "Iterating n -> n/2 (even) and n -> 3n + 1 (odd) reaches 1 for every positive integer n. Remains open; best general result is Tao's 2019 almost-all bound."
     },
     {
@@ -89,9 +93,10 @@
       "field": "Algebra",
       "year_posed": 1930,
       "math_status": "Open",
-      "lean_status": "Not Started",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.KotheConjecture",
       "summary": "In any associative ring, if a ring has no nonzero nil two-sided ideals, then it has no nonzero nil one-sided ideals (equivalently, the sum of two nil left ideals is nil). Remains open."
     },
     {
@@ -136,9 +141,10 @@
       "field": "Discrete Geometry",
       "year_posed": 1933,
       "math_status": "Disproved",
-      "lean_status": "External Lean 4 Available",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": true,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.BorsukConjecture",
       "summary": "Can every bounded set in R^d be partitioned into d + 1 pieces of smaller diameter? Disproved for d >= 64 (Kahn-Kalai 1993; Bondarenko/Jenrich 2013); Discrete Borsuk Conjecture 3 counterexample formalized in Lean 4 (2026); d = 4 remains open."
     },
     {
@@ -147,9 +153,10 @@
       "field": "Topology",
       "year_posed": 1904,
       "math_status": "Proved",
-      "lean_status": "In Progress",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.PoincareConjecture",
       "summary": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere S^3. Proved by Perelman (2002-2003) via Ricci flow with surgery; full Lean 4 formalization remains an active goal."
     },
     {
@@ -158,9 +165,10 @@
       "field": "Mathematical Physics",
       "year_posed": 2000,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "In Progress",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.NavierStokes",
       "summary": "Whether smooth solutions always exist for 3D incompressible Navier-Stokes equations. Finite-time blow-up for forced 3D flow claimed in September 2026 with partial Lean 4 formalization; under community review."
     },
     {
@@ -169,9 +177,10 @@
       "field": "Mathematical Physics",
       "year_posed": 2000,
       "math_status": "Open",
-      "lean_status": "Not Started",
+      "lean_status": "Statement & Lemmas",
       "external_lean_verified": false,
-      "dossier_status": "Planned",
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.YangMillsMassGap",
       "summary": "Prove that for any compact simple gauge group G, a non-trivial quantum Yang-Mills theory exists on R^4 and has a strictly positive mass gap. Open Millennium Prize Problem."
     },
     {

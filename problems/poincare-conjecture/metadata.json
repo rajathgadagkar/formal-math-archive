@@ -1,0 +1,14 @@
+{
+  "id": "poincare-conjecture",
+  "title": "Poincaré Conjecture",
+  "field": "Topology",
+  "year_posed": 1904,
+  "proposer": "Henri Poincaré",
+  "math_status": "Proved",
+  "resolution_date": "2003-07-17",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.PoincareConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

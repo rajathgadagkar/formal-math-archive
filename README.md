@@ -3,7 +3,7 @@
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Lean 4](https://img.shields.io/badge/Lean-v4.37.1-purple.svg)](lean-toolchain)
 [![Problems Tracked](https://img.shields.io/badge/Problems_Tracked-19-brightgreen.svg)](catalog/problems.json)
-[![Complete Dossiers](https://img.shields.io/badge/Complete_Dossiers-10%2F19-informational.svg)](#problem-status-tracker)
+[![Complete Dossiers](https://img.shields.io/badge/Complete_Dossiers-19%2F19-brightgreen.svg)](#problem-status-tracker)
 
 An open, standalone library and verification archive of landmark problems and proofs across **Mathematics**, **Theoretical Computer Science**, **Mathematical Physics**, and the **Mathematical Sciences**—with a dedicated focus on both classical milestones and the historic wave of AI-assisted breakthroughs.
 
@@ -22,7 +22,7 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 | Metric | Count |
 | :--- | :---: |
 | **Total Problems Tracked** | **19** |
-| **Complete Dossiers (with Lean 4 modules)** | **10** |
+| **Complete Dossiers (with Lean 4 modules)** | **19 / 19** |
 | **Proved / Disproved / Partially Resolved** | **9** |
 | **Proof Claimed (Under Community Review)** | **6** |
 | **Open Problems** | **4** |
@@ -40,20 +40,20 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 | # | Problem | Field | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :-: | :--- | :--- | :-: | :--- | :--- | :-: |
 | 1 | [**Riemann Hypothesis**](problems/riemann-hypothesis/README.md) | Number Theory | 1859 | **Proved** *(Nov 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/riemann-hypothesis/README.md) |
-| 2 | **Quasi-Riemann Hypothesis** | Number Theory | 1914 | **Proved** *(Superseded by RH)* | `External Lean 4 Available` | Planned |
+| 2 | [**Quasi-Riemann Hypothesis**](problems/quasi-riemann-hypothesis/README.md) | Number Theory | 1914 | **Proved** *(Superseded by RH)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/quasi-riemann-hypothesis/README.md) |
 | 3 | [**Fermat's Last Theorem**](problems/fermats-last-theorem/README.md) | Number Theory | 1637 | **Proved** *(1995; Lean 4 Sep 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/fermats-last-theorem/README.md) |
-| 4 | **Birch & Swinnerton-Dyer Conjecture** | Number Theory | 1965 | **Claimed (Under Review)** *(Rank part, Dec 2026)* | `External Lean 4 Available` | Planned |
-| 5 | **abc Conjecture** | Number Theory | 1985 | **Claimed (Under Review)** *(Dec 2026)* | `In Progress` | Planned |
-| 6 | **Collatz Conjecture** | Number Theory | 1937 | **Open** | `Not Started` | Planned |
+| 4 | [**Birch & Swinnerton-Dyer Conjecture**](problems/birch-swinnerton-dyer/README.md) | Number Theory | 1965 | **Claimed (Under Review)** *(Rank part, Dec 2026)* | `Statement & Lemmas` | [Read](problems/birch-swinnerton-dyer/README.md) |
+| 5 | [**abc Conjecture**](problems/abc-conjecture/README.md) | Number Theory | 1985 | **Claimed (Under Review)** *(Dec 2026)* | `Statement & Lemmas` | [Read](problems/abc-conjecture/README.md) |
+| 6 | [**Collatz Conjecture**](problems/collatz-conjecture/README.md) | Number Theory | 1937 | **Open** | `Statement & Lemmas` | [Read](problems/collatz-conjecture/README.md) |
 | 7 | [**Jacobian Conjecture**](problems/jacobian-conjecture/README.md) | Algebraic Geometry | 1939 | **Partially Resolved** *(Disproved $n \ge 3$, Jul 2026; $n=2$ Open)* | `Statement & Lemmas` | [Read](problems/jacobian-conjecture/README.md) |
-| 8 | **Köthe Conjecture** | Algebra | 1930 | **Open** | `Not Started` | Planned |
+| 8 | [**Köthe Conjecture**](problems/kothe-conjecture/README.md) | Algebra | 1930 | **Open** | `Statement & Lemmas` | [Read](problems/kothe-conjecture/README.md) |
 | 9 | [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/sendov-conjecture/README.md) |
 | 10 | [**Cap Set Problem**](problems/cap-set-problem/README.md) | Combinatorics | 1971 | **Proved** *(2016)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/cap-set-problem/README.md) |
 | 11 | [**Erdős Unit Distance Problem**](problems/erdos-unit-distance/README.md) | Discrete Geometry | 1946 | **Disproved** *(May 2026)* | `Statement & Lemmas` | [Read](problems/erdos-unit-distance/README.md) |
-| 12 | **Borsuk's Conjecture** | Discrete Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | `External Lean 4 Available` | Planned |
-| 13 | **Poincaré Conjecture** | Topology | 1904 | **Proved** *(2003)* | `In Progress` | Planned |
-| 14 | **Navier–Stokes Existence & Smoothness** | Mathematical Physics | 2000 | **Claimed (Under Review)** *(Forced blow-up, Sep 2026)* | `In Progress` | Planned |
-| 15 | **Yang–Mills Existence & Mass Gap** | Mathematical Physics | 2000 | **Open** | `Not Started` | Planned |
+| 12 | [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/borsuk-conjecture/README.md) |
+| 13 | [**Poincaré Conjecture**](problems/poincare-conjecture/README.md) | Topology | 1904 | **Proved** *(2003)* | `Statement & Lemmas` | [Read](problems/poincare-conjecture/README.md) |
+| 14 | [**Navier–Stokes Existence & Smoothness**](problems/navier-stokes/README.md) | Mathematical Physics | 2000 | **Claimed (Under Review)** *(Forced blow-up, Sep 2026)* | `Statement & Lemmas` | [Read](problems/navier-stokes/README.md) |
+| 15 | [**Yang–Mills Existence & Mass Gap**](problems/yang-mills-mass-gap/README.md) | Mathematical Physics | 2000 | **Open** | `Statement & Lemmas` | [Read](problems/yang-mills-mass-gap/README.md) |
 | 16 | [**P vs NP**](problems/p-vs-np/README.md) | Theoretical CS | 1971 | **Open** | `Statement & Lemmas` | [Read](problems/p-vs-np/README.md) |
 | 17 | [**Exponential Time Hypothesis (ETH)**](problems/exponential-time-hypothesis/README.md) | Theoretical CS | 1999 | **Claimed (Under Review)** *(Refutation, Oct 2026)* | `Statement & Lemmas` | [Read](problems/exponential-time-hypothesis/README.md) |
 | 18 | [**VP vs VNP**](problems/vp-vs-vnp/README.md) | Theoretical CS | 1979 | **Claimed (Under Review)** *($\text{VP} \neq \text{VNP}$, Nov 2026)* | `Statement & Lemmas` | [Read](problems/vp-vs-vnp/README.md) |
@@ -119,8 +119,8 @@ formal-math-archive/
 
 - **Phase 1 (Complete):** Core repository architecture, Apache-2.0 license, CI Lean 4 verification workflow, 19-problem master catalog, and 5 flagship dossiers with Lean 4 modules.
 - **Phase 2 (Complete):** Complete dossiers and Lean 4 modules for **Sendov's Conjecture**, **Erdős Unit Distance Problem**, **Matrix Multiplication ($\omega = 9/4$)**, **Exponential Time Hypothesis**, and **VP vs VNP**, plus companion Google Drive archive structure.
-- **Phase 3 (Next):** Complete dossiers for **Navier–Stokes**, **Birch & Swinnerton-Dyer**, **abc Conjecture**, **Borsuk's Conjecture**, **Poincaré Conjecture**, **Yang–Mills**, **Collatz**, **Köthe**, and **Quasi-Riemann**.
-- **Phase 4:** Integrate self-contained Lean 4 proofs (or verified compact refactorings) and link SHA-256-checked Google Drive proof bundles for multi-million-line formalizations.
+- **Phase 3 (Complete):** Complete dossiers and Lean 4 modules for all remaining 9 problems (**Quasi-Riemann**, **Birch & Swinnerton-Dyer**, **abc Conjecture**, **Collatz**, **Köthe**, **Borsuk**, **Poincaré**, **Navier–Stokes**, and **Yang–Mills**) — reaching **19/19** complete dossiers and CI-verified Lean 4 modules.
+- **Phase 4 (Next):** Independently compile and kernel-verify full external Lean 4 proofs using Google Colab + Google Drive (5 TB), archive SHA-256-checked proof bundles and verification transcripts in `formal-math-archive/`, and promote verified proofs to `Verified (Lean 4)`.
 
 ---
 

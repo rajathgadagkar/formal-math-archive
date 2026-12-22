@@ -1,0 +1,14 @@
+{
+  "id": "collatz-conjecture",
+  "title": "Collatz Conjecture",
+  "field": "Number Theory",
+  "year_posed": 1937,
+  "proposer": "Lothar Collatz",
+  "math_status": "Open",
+  "resolution_date": null,
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.CollatzConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}
