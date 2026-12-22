@@ -1,12 +1,21 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "last_updated": "2026-12-22",
   "maintainer": "Rajath Gadagkar",
+  "domains": [
+    "Number Theory",
+    "Algebra & Algebraic Geometry",
+    "Analysis & Topology",
+    "Combinatorics & Discrete Geometry",
+    "Theoretical Computer Science",
+    "Mathematical Physics"
+  ],
   "problems": [
     {
       "id": "riemann-hypothesis",
       "title": "Riemann Hypothesis",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Analytic Number Theory",
       "year_posed": 1859,
       "math_status": "Proved",
       "lean_status": "Statement & Lemmas",
@@ -18,7 +27,8 @@
     {
       "id": "quasi-riemann-hypothesis",
       "title": "Quasi-Riemann Hypothesis",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Analytic Number Theory",
       "year_posed": 1914,
       "math_status": "Proved",
       "lean_status": "Statement & Lemmas",
@@ -30,7 +40,8 @@
     {
       "id": "fermats-last-theorem",
       "title": "Fermat's Last Theorem",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Algebraic Number Theory",
       "year_posed": 1637,
       "math_status": "Proved",
       "lean_status": "Statement & Lemmas",
@@ -42,7 +53,8 @@
     {
       "id": "birch-swinnerton-dyer",
       "title": "Birch and Swinnerton-Dyer Conjecture",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Arithmetic Geometry",
       "year_posed": 1965,
       "math_status": "Claimed (Under Review)",
       "lean_status": "Statement & Lemmas",
@@ -54,7 +66,8 @@
     {
       "id": "abc-conjecture",
       "title": "abc Conjecture",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Diophantine Number Theory",
       "year_posed": 1985,
       "math_status": "Claimed (Under Review)",
       "lean_status": "Statement & Lemmas",
@@ -66,7 +79,8 @@
     {
       "id": "collatz-conjecture",
       "title": "Collatz Conjecture",
-      "field": "Number Theory",
+      "domain": "Number Theory",
+      "field": "Discrete Dynamical Systems",
       "year_posed": 1937,
       "math_status": "Open",
       "lean_status": "Statement & Lemmas",
@@ -78,6 +92,7 @@
     {
       "id": "jacobian-conjecture",
       "title": "Jacobian Conjecture",
+      "domain": "Algebra & Algebraic Geometry",
       "field": "Algebraic Geometry",
       "year_posed": 1939,
       "math_status": "Partially Resolved",
@@ -90,7 +105,8 @@
     {
       "id": "kothe-conjecture",
       "title": "Köthe Conjecture",
-      "field": "Algebra",
+      "domain": "Algebra & Algebraic Geometry",
+      "field": "Noncommutative Ring Theory",
       "year_posed": 1930,
       "math_status": "Open",
       "lean_status": "Statement & Lemmas",
@@ -102,6 +118,7 @@
     {
       "id": "sendov-conjecture",
       "title": "Sendov's Conjecture",
+      "domain": "Analysis & Topology",
       "field": "Complex Analysis",
       "year_posed": 1958,
       "math_status": "Proved",
@@ -112,9 +129,23 @@
       "summary": "For a complex polynomial of degree >= 2 with all roots in the closed unit disk, every root has a critical point within distance 1. Proved and formalized in Lean 4 in August 2026."
     },
     {
+      "id": "poincare-conjecture",
+      "title": "Poincaré Conjecture",
+      "domain": "Analysis & Topology",
+      "field": "Low-Dimensional Topology",
+      "year_posed": 1904,
+      "math_status": "Proved",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": false,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.PoincareConjecture",
+      "summary": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere S^3. Proved by Perelman (2002-2003) via Ricci flow with surgery; full Lean 4 formalization remains an active goal."
+    },
+    {
       "id": "cap-set-problem",
       "title": "Cap Set Problem",
-      "field": "Combinatorics",
+      "domain": "Combinatorics & Discrete Geometry",
+      "field": "Additive Combinatorics",
       "year_posed": 1971,
       "math_status": "Proved",
       "lean_status": "Statement & Lemmas",
@@ -126,6 +157,7 @@
     {
       "id": "erdos-unit-distance",
       "title": "Erdős Unit Distance Problem",
+      "domain": "Combinatorics & Discrete Geometry",
       "field": "Discrete Geometry",
       "year_posed": 1946,
       "math_status": "Disproved",
@@ -138,7 +170,8 @@
     {
       "id": "borsuk-conjecture",
       "title": "Borsuk's Conjecture",
-      "field": "Discrete Geometry",
+      "domain": "Combinatorics & Discrete Geometry",
+      "field": "Discrete & Convex Geometry",
       "year_posed": 1933,
       "math_status": "Disproved",
       "lean_status": "Statement & Lemmas",
@@ -148,45 +181,10 @@
       "summary": "Can every bounded set in R^d be partitioned into d + 1 pieces of smaller diameter? Disproved for d >= 64 (Kahn-Kalai 1993; Bondarenko/Jenrich 2013); Discrete Borsuk Conjecture 3 counterexample formalized in Lean 4 (2026); d = 4 remains open."
     },
     {
-      "id": "poincare-conjecture",
-      "title": "Poincaré Conjecture",
-      "field": "Topology",
-      "year_posed": 1904,
-      "math_status": "Proved",
-      "lean_status": "Statement & Lemmas",
-      "external_lean_verified": false,
-      "dossier_status": "Complete",
-      "lean_module": "FormalMathArchive.Problems.PoincareConjecture",
-      "summary": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere S^3. Proved by Perelman (2002-2003) via Ricci flow with surgery; full Lean 4 formalization remains an active goal."
-    },
-    {
-      "id": "navier-stokes",
-      "title": "Navier–Stokes Existence and Smoothness",
-      "field": "Mathematical Physics",
-      "year_posed": 2000,
-      "math_status": "Claimed (Under Review)",
-      "lean_status": "Statement & Lemmas",
-      "external_lean_verified": false,
-      "dossier_status": "Complete",
-      "lean_module": "FormalMathArchive.Problems.NavierStokes",
-      "summary": "Whether smooth solutions always exist for 3D incompressible Navier-Stokes equations. Finite-time blow-up for forced 3D flow claimed in September 2026 with partial Lean 4 formalization; under community review."
-    },
-    {
-      "id": "yang-mills-mass-gap",
-      "title": "Yang–Mills Existence and Mass Gap",
-      "field": "Mathematical Physics",
-      "year_posed": 2000,
-      "math_status": "Open",
-      "lean_status": "Statement & Lemmas",
-      "external_lean_verified": false,
-      "dossier_status": "Complete",
-      "lean_module": "FormalMathArchive.Problems.YangMillsMassGap",
-      "summary": "Prove that for any compact simple gauge group G, a non-trivial quantum Yang-Mills theory exists on R^4 and has a strictly positive mass gap. Open Millennium Prize Problem."
-    },
-    {
       "id": "p-vs-np",
       "title": "P vs NP",
-      "field": "Theoretical Computer Science",
+      "domain": "Theoretical Computer Science",
+      "field": "Computational Complexity",
       "year_posed": 1971,
       "math_status": "Open",
       "lean_status": "Statement & Lemmas",
@@ -198,7 +196,8 @@
     {
       "id": "exponential-time-hypothesis",
       "title": "Exponential Time Hypothesis (ETH)",
-      "field": "Theoretical Computer Science",
+      "domain": "Theoretical Computer Science",
+      "field": "Fine-Grained Complexity",
       "year_posed": 1999,
       "math_status": "Claimed (Under Review)",
       "lean_status": "Statement & Lemmas",
@@ -210,7 +209,8 @@
     {
       "id": "vp-vs-vnp",
       "title": "VP vs VNP",
-      "field": "Theoretical Computer Science",
+      "domain": "Theoretical Computer Science",
+      "field": "Algebraic Complexity",
       "year_posed": 1979,
       "math_status": "Claimed (Under Review)",
       "lean_status": "Statement & Lemmas",
@@ -222,7 +222,8 @@
     {
       "id": "matrix-multiplication",
       "title": "Matrix Multiplication Exponent (ω)",
-      "field": "Theoretical Computer Science",
+      "domain": "Theoretical Computer Science",
+      "field": "Algebraic Complexity",
       "year_posed": 1969,
       "math_status": "Claimed (Under Review)",
       "lean_status": "Statement & Lemmas",
@@ -230,6 +231,32 @@
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.MatrixMultiplication",
       "summary": "Determine the infimum exponent omega for multiplying n x n matrices. Matching lower-bound proof establishing omega = 9/4 for division-free arithmetic circuits over arbitrary fields released with Lean 4 verification in late 2026."
+    },
+    {
+      "id": "navier-stokes",
+      "title": "Navier–Stokes Existence and Smoothness",
+      "domain": "Mathematical Physics",
+      "field": "Partial Differential Equations",
+      "year_posed": 2000,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": false,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.NavierStokes",
+      "summary": "Whether smooth solutions always exist for 3D incompressible Navier-Stokes equations. Finite-time blow-up for forced 3D flow claimed in September 2026 with partial Lean 4 formalization; under community review."
+    },
+    {
+      "id": "yang-mills-mass-gap",
+      "title": "Yang–Mills Existence and Mass Gap",
+      "domain": "Mathematical Physics",
+      "field": "Quantum Field Theory",
+      "year_posed": 2000,
+      "math_status": "Open",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": false,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.YangMillsMassGap",
+      "summary": "Prove that for any compact simple gauge group G, a non-trivial quantum Yang-Mills theory exists on R^4 and has a strictly positive mass gap. Open Millennium Prize Problem."
     }
   ]
 }

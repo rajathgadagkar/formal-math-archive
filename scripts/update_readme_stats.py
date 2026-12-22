@@ -16,6 +16,7 @@ README_PATH = ROOT / "README.md"
 REQUIRED_FIELDS = {
     "id",
     "title",
+    "domain",
     "field",
     "year_posed",
     "math_status",
@@ -105,10 +106,12 @@ def main() -> int:
         return 1
 
     math_counts = Counter(p["math_status"] for p in problems)
+    domain_counts = Counter(p["domain"] for p in problems)
     dossier_counts = Counter(p["dossier_status"] for p in problems)
     lean_counts = Counter(p["lean_status"] for p in problems)
 
     print(f"Catalog validation PASSED ({len(problems)} problems).")
+    print("  Domains:         ", dict(domain_counts))
     print("  Math statuses:   ", dict(math_counts))
     print("  Lean statuses:   ", dict(lean_counts))
     print("  Dossier statuses:", dict(dossier_counts))

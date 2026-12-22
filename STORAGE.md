@@ -17,6 +17,7 @@ The maintainer hosts a dedicated **Google Drive Archive** for large companion ar
 | **`lean-bundles/`** | Multi-million-line Lean 4 proof exports & `.tar.zst` bundles | [Open Folder](https://drive.google.com/drive/folders/1hJZztsnf6FJmJlVGUDB4lI2l1fME06k-) |
 | **`verification-logs/`** | Independent kernel replay & `#print axioms` audit transcripts | [Open Folder](https://drive.google.com/drive/folders/1fj8lV5s02m4pCoKY73N2q2xdQ4Zyp2Uy) |
 | **`datasets/`** | Polynomial counterexamples, SAT certificates, & tensor tables | [Open Folder](https://drive.google.com/drive/folders/1a0EPF7qUHHSr9V-DYSUYyjBPewOiJBaa) |
+| **`lean4_proof_verifier.ipynb`** | Google Colab Lean 4 verification & archiving notebook | [Open in Colab](https://colab.research.google.com/drive/1xt4wtXdAT0alN-kS1VFudWCV9lZm3SzN) |
 
 *(Note: Folders are private to the maintainer by default; individual verified artifacts are shared read-only as they are audited and linked from problem dossiers.)*
 
