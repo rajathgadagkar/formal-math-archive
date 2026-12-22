@@ -2,10 +2,10 @@
 
 | Field | Value |
 | :--- | :--- |
-| **Domain** | Additive Combinatorics |
+| **Domain** | Combinatorics & Discrete Geometry (Additive Combinatorics) |
 | **Year Posed** | 1971 (Pellegrino / Meshulam / Erdős–Turán lineage) |
 | **Mathematical Status** | **Proved** *(Ellenberg & Gijswijt, 2016)* |
-| **Repo Lean 4 Status** | `Statement & Lemmas` *(Complete Lean proof formalized by Dahmen, Hölzl, & Lewis)* |
+| **Repo Lean 4 Status** | `Statement & Lemmas` *(Full Lean 4 verification in progress via Colab)* |
 | **Lean Module** | [`FormalMathArchive.Problems.CapSetProblem`](../../FormalMathArchive/Problems/CapSetProblem.lean) |
 
 ---
@@ -14,55 +14,77 @@
 
 A **cap set** in $\mathbb{F}_3^n$ is a subset $A \subseteq \mathbb{F}_3^n$ containing no three distinct elements forming a 3-term arithmetic progression (equivalently, no three distinct $x, y, z \in A$ with $x + y + z = 0$, i.e., no affine line in $\mathbb{F}_3^n$).
 
-In the card game *SET*, each card corresponds to a point in $\mathbb{F}_3^4$, and a valid "set" is an affine line; thus a cap set is a collection of cards containing no *SET*.
-
 > **Cap Set Theorem (Ellenberg–Gijswijt, 2016):** Every cap set $A \subseteq \mathbb{F}_3^n$ satisfies
-> $$|A| \le 3 \cdot \left(\frac{3}{2^{2/3}} \cdots \right)^n \le 2.756^n.$$
-> More precisely, $|A| \le 3 \cdot c^n$ where $c = \inf_{0 < x < 1} \frac{1 + x + x^2}{x^{2/3}} \approx 2.75510461 < 3$.
+> $$|A| \le 3 \cdot c^n, \qquad c = \inf_{0 < t < 1} \frac{1 + t + t^2}{t^{2/3}} = \frac{3}{8^{1/3}} \left(\text{at } t = \frac{\sqrt{33} - 1}{8}\right) \approx 2.75510461 < 3.$$
 
 ---
 
 ## 2. Historical Timeline
 
-- **1971 — Giuseppe Pellegrino:** Determined the exact maximum cap set size in $\mathbb{F}_3^4$ is $20$ (the maximum number of *SET* cards with no set).
+- **1971 — Giuseppe Pellegrino:** Determined that the maximum cap set size in $\mathbb{F}_3^4$ is $20$.
 - **1995 — Roy Meshulam:** Used Fourier analysis on $\mathbb{F}_3^n$ to prove $|A| \le 2 \cdot 3^n / n$.
-- **2012 — Michael Bateman & Nets Katz:** Improved the bound to $O(3^n / n^{1+\epsilon})$, a tour de force of additive combinatorics.
-- **May 2016 — Ernie Croot, Vsevolod Lev, & Péter Pach:** Introduced a breakthrough polynomial method proving an exponential upper bound $4^{0.926 n}$ for 3-AP-free sets in $\mathbb{Z}_4^n$.
-- **May 2016 — Jordan Ellenberg & Dion Gijswijt:** Within days, adapted the Croot–Lev–Pach polynomial method to $\mathbb{F}_3^n$, resolving the decades-old Cap Set Problem with $|A| \le 2.756^n$.
-- **2016 — Terence Tao:** Reformulated the Ellenberg–Gijswijt proof cleanly via the **slice rank** of tensors.
-- **2019 — Dahmen, Hölzl, & Lewis:** Completed a full formal verification of the Ellenberg–Gijswijt theorem in Lean.
-- **2023–2026 — AI Lower-Bound Discoveries:** LLM-guided program search (FunSearch and successors) discovered record-breaking large cap sets in $\mathbb{F}_3^8$ (size $512$), reviving interest in the lower-bound constant (currently $> 2.2202^n$).
+- **2012 — Michael Bateman & Nets Katz:** Improved the upper bound to $O(3^n / n^{1+\epsilon})$.
+- **May 2016 — Ernie Croot, Vsevolod Lev, & Péter Pach:** Introduced the polynomial method over $\mathbb{Z}_4^n$, proving an exponential upper bound $4^{0.926n}$.
+- **May 2016 — Jordan Ellenberg & Dion Gijswijt:** Adapted the Croot–Lev–Pach polynomial method to $\mathbb{F}_3^n$, proving $|A| \le 3 \cdot (2.7552)^n$.
+- **2016 — Terence Tao:** Recast the proof cleanly using the **slice rank** of 3-tensors.
+- **2019–2026 — Formal Verification & Lower Bounds:** Formally verified in Lean (Dahmen–Hölzl–Lewis, 2019) and ported to zero-dependency Lean 4 (`fields-capset-lean4`); AI-guided search (FunSearch and successors) discovered record cap sets in $\mathbb{F}_3^8$ (size $512$), pushing the asymptotic lower bound above $2.2202^n$.
 
 ---
 
-## 3. Complete Human-Readable Proof (Tao's Slice-Rank Formulation)
+## 3. Complete Human-Readable Proof (Ellenberg–Gijswijt / Tao Slice-Rank Method)
 
-### Key Characterization in $\mathbb{F}_3^n$
-In $\mathbb{F}_3$, $2 \equiv -1 \pmod 3$, so three elements $x, y, z \in \mathbb{F}_3^n$ satisfy $x + z = 2y$ if and only if $x + y + z = 0$. Therefore, $A \subseteq \mathbb{F}_3^n$ is a cap set if and only if for all $x, y, z \in A$:
-$$x + y + z = 0 \iff x = y = z.$$
+### Step 1: Equivalence of 3-APs and $x + y + z = 0$ in $\mathbb{F}_3^n$
+In $\mathbb{F}_3$, $2 \equiv -1 \pmod 3$. Thus three points $x, y, z \in \mathbb{F}_3^n$ satisfy the arithmetic progression equation $x + z = 2y$ if and only if $x + y + z = 0$. Moreover, if $x + y + z = 0$ and any two of $x, y, z$ are equal (say $x = y$), then $2x + z = 0 \implies z = -2x = x$, so all three are equal. Therefore:
+> $A \subseteq \mathbb{F}_3^n$ is a cap set if and only if for all $x, y, z \in A$,
+> $$x + y + z = 0 \iff x = y = z.$$
 
-### Definition: Slice Rank
-A function $T : A \times A \times A \to \mathbb{F}_3$ has **slice rank 1** if it can be written in one of the three factored forms:
-$$f(x)g(y, z), \quad f(y)g(x, z), \quad \text{or} \quad f(z)g(x, y).$$
-The **slice rank** $\operatorname{sr}(T)$ is the minimum number of slice-rank-1 functions whose sum is $T$.
+### Step 2: Slice Rank of a 3-Tensor
+Let $\mathbb{F}$ be a field and $A$ a finite set. A function $T : A \times A \times A \to \mathbb{F}$ has **slice rank $1$** if it is nonzero and can be written in one of the three factored forms:
+$$f(x)g(y, z), \qquad f(y)g(x, z), \qquad \text{or} \qquad f(z)g(x, y).$$
+The **slice rank** $\operatorname{sr}(T)$ is the minimum integer $r \ge 0$ such that $T$ is a sum of $r$ slice-rank-$1$ functions.
 
-### Lemma 1 (Diagonal Tensor Lemma)
-If $T(x, y, z) = \mathbf{1}_{x = y = z}$ on $A^3$, then $\operatorname{sr}(T) = |A|$.
-*(Proof sketch: Any decomposition into $r_1 + r_2 + r_3$ slices of the three types defines subspaces of functions on $A$; choosing a vector $v : A \to \mathbb{F}_3$ orthogonal to the $r_2 + r_3$ slices of types 2 and 3 with support size $\ge |A| - r_2 - r_3$ forces the contracted matrix $M(y, z) = \sum_x v(x) T(x, y, z) = \operatorname{diag}(v)$ to have rank $\le r_1$, hence $|A| - r_2 - r_3 \le r_1$, so $r_1 + r_2 + r_3 \ge |A|$.)*
+### Step 3: Diagonal Tensor Lemma
+> **Lemma 1:** Let $\delta : A^3 \to \mathbb{F}$ be the diagonal tensor $\delta(x, y, z) = 1$ if $x = y = z$, and $0$ otherwise. Then $\operatorname{sr}(\delta) = |A|$.
 
-### Lemma 2 (Polynomial Upper Bound on Slice Rank)
-For any cap set $A \subseteq \mathbb{F}_3^n$, consider the polynomial over $\mathbb{F}_3$:
+**Proof:**
+The upper bound $\operatorname{sr}(\delta) \le |A|$ is immediate: $\delta(x, y, z) = \sum_{a \in A} \mathbf{1}_{x=a} \cdot \mathbf{1}_{y=z=a}$.
+
+For the lower bound, suppose $\delta$ is a sum of $r = r_1 + r_2 + r_3$ slices:
+$$\delta(x, y, z) = \sum_{i=1}^{r_1} f_i(x) g_i(y, z) + \sum_{j=1}^{r_2} h_j(y) p_j(x, z) + \sum_{k=1}^{r_3} q_k(z) s_k(x, y).$$
+Consider the vector space $V = \mathbb{F}^A$ of all functions $v : A \to \mathbb{F}$ ($\dim V = |A|$). Let $W \subseteq V$ be the subspace of functions $v : A \to \mathbb{F}$ satisfying the $r_1$ linear equations
+$$\sum_{x \in A} v(x) f_i(x) = 0 \quad \text{for all } i = 1, \dots, r_1.$$
+Then $\dim W \ge |A| - r_1$. Any subspace $W \subseteq \mathbb{F}^A$ of dimension $d = \dim W$ contains a vector $v \in W$ with $|\operatorname{supp}(v)| \ge d$ (by Gaussian elimination / row-echelon form on a $d \times |A|$ basis matrix, taking a linear combination of the $d$ pivot rows that is nonzero on all $d$ pivot coordinates).
+
+Choose such a $v \in W$ with $|\operatorname{supp}(v)| \ge |A| - r_1$, and contract the first coordinate of $\delta$ against $v$ to form the $|A| \times |A|$ matrix $M$:
+$$M(y, z) := \sum_{x \in A} v(x) \delta(x, y, z) = \begin{cases} v(y) & \text{if } y = z, \\ 0 & \text{if } y \neq z. \end{cases}$$
+On the one hand, $M$ is a diagonal matrix with $|\operatorname{supp}(v)|$ nonzero diagonal entries, so:
+$$\operatorname{rank}(M) = |\operatorname{supp}(v)| \ge |A| - r_1.$$
+On the other hand, substituting the slice decomposition into $M(y, z)$ eliminates the entire first sum (since $v \in W$):
+$$M(y, z) = \sum_{j=1}^{r_2} h_j(y) \underbrace{\left(\sum_{x \in A} v(x) p_j(x, z)\right)}_{\tilde{p}_j(z)} + \sum_{k=1}^{r_3} q_k(z) \underbrace{\left(\sum_{x \in A} v(x) s_k(x, y)\right)}_{\tilde{s}_k(y)}.$$
+Each term is a rank-$1$ matrix, so $\operatorname{rank}(M) \le r_2 + r_3$. Combining the two inequalities:
+$$|A| - r_1 \le \operatorname{rank}(M) \le r_2 + r_3 \implies |A| \le r_1 + r_2 + r_3 = r. \quad \blacksquare$$
+
+### Step 4: Polynomial Representation & Degree Partition
+Let $A \subseteq \mathbb{F}_3^n$ be a cap set. Define the polynomial $P \in \mathbb{F}_3[x_1, \dots, x_n, y_1, \dots, y_n, z_1, \dots, z_n]$ by:
 $$P(x, y, z) = \prod_{i=1}^n \left(1 - (x_i + y_i + z_i)^2\right).$$
-Because $u^2 \in \{0, 1\}$ in $\mathbb{F}_3$, we have $1 - u^2 = 1$ if $u = 0$ and $0$ otherwise. Thus for $x, y, z \in A$:
-$$P(x, y, z) = \mathbf{1}_{x + y + z = 0} = \mathbf{1}_{x = y = z}.$$
-Now expand $P(x, y, z)$ as a sum of monomials of total degree $\le 2n$ in $(x, y, z)$ (reducing each variable's degree mod $3$ so every variable has degree $\le 2$). In every monomial $x^\alpha y^\beta z^\gamma$, since $|\alpha| + |\beta| + |\gamma| \le 2n$, at least one of $|\alpha|, |\beta|, |\gamma|$ is $\le \lfloor 2n / 3 \rfloor$. Grouping terms by that low-degree monomial shows:
-$$\operatorname{sr}(P) \le 3 \cdot M_n,$$
-where $M_n$ is the number of monomials in $n$ variables of individual degree $\le 2$ and total degree $\le 2n / 3$.
+For any $u \in \mathbb{F}_3$, $u^2 = 0$ if $u = 0$ and $u^2 = 1$ if $u \in \{1, 2\}$. Hence $1 - (x_i + y_i + z_i)^2 = \mathbf{1}_{x_i + y_i + z_i = 0}$, and taking the product over $i = 1, \dots, n$ yields:
+$$P(x, y, z) = \mathbf{1}_{x + y + z = 0}.$$
+Restricted to $x, y, z \in A$, Step 1 gives $P(x, y, z) = \delta(x, y, z)$.
 
-### Conclusion
-Combining Lemma 1 and Lemma 2 gives $|A| = \operatorname{sr}(P) \le 3 \cdot M_n$. Applying the Chernoff / generating-function bound:
-$$M_n \le \inf_{0 < t < 1} \frac{(1 + t + t^2)^n}{t^{2n/3}} = \left(\inf_{0 < t < 1} \frac{1 + t + t^2}{t^{2/3}}\right)^n \approx 2.755105^n,$$
-completing the proof. $\blacksquare$
+Now expand $P(x, y, z)$ as a linear combination of monomials $x^\alpha y^\beta z^\gamma$ with $\alpha, \beta, \gamma \in \{0, 1, 2\}^n$. Every factor $1 - (x_i + y_i + z_i)^2$ has total degree $2$, so every monomial in the expansion satisfies:
+$$|\alpha| + |\beta| + |\gamma| \le 2n, \qquad \text{where } |\alpha| = \sum_{i=1}^n \alpha_i.$$
+By the pigeonhole principle, for every monomial appearing in $P$, at least one of $|\alpha|, |\beta|, |\gamma|$ is at most $\lfloor 2n / 3 \rfloor$. Partition all monomials of $P$ into three groups according to whether $|\alpha| \le 2n/3$, else $|\beta| \le 2n/3$, else $|\gamma| \le 2n/3$. Grouping terms by the low-degree monomial gives:
+$$P(x, y, z) = \sum_{\substack{\alpha \in \{0,1,2\}^n \\ |\alpha| \le 2n/3}} x^\alpha g_\alpha(y, z) + \sum_{\substack{\beta \in \{0,1,2\}^n \\ |\beta| \le 2n/3}} y^\beta h_\beta(x, z) + \sum_{\substack{\gamma \in \{0,1,2\}^n \\ |\gamma| \le 2n/3}} z^\gamma q_\gamma(x, y).$$
+Each summand has slice rank at most $1$. Letting $M_n = \bigl|\{\alpha \in \{0, 1, 2\}^n : |\alpha| \le 2n/3\}\bigr|$, we obtain:
+$$|A| = \operatorname{sr}(\delta) = \operatorname{sr}(P|_{A^3}) \le 3 M_n.$$
+
+### Step 5: Exact Generating-Function / Chernoff Bound
+For any $t \in (0, 1)$, every $\alpha \in \{0, 1, 2\}^n$ with $|\alpha| \le 2n/3$ satisfies $t^{|\alpha| - 2n/3} \ge 1$. Therefore:
+$$M_n \le \sum_{\alpha \in \{0, 1, 2\}^n} t^{|\alpha| - 2n/3} = t^{-2n/3} \prod_{i=1}^n (1 + t + t^2) = \left(\frac{1 + t + t^2}{t^{2/3}}\right)^n.$$
+Differentiating $\phi(t) = (1 + t + t^2) t^{-2/3}$ and setting $\phi'(t) = 0$ gives:
+$$4t^2 + t - 2 = 0 \implies t^* = \frac{-1 + \sqrt{33}}{8} \approx 0.59307033.$$
+Evaluating at $t^*$ yields $\phi(t^*) \approx 2.75510461 < 2.756$, hence:
+$$|A| \le 3 \cdot (2.75510461)^n. \quad \blacksquare$$
 
 ---
 
@@ -70,9 +92,8 @@ completing the proof. $\blacksquare$
 
 See [`FormalMathArchive/Problems/CapSetProblem.lean`](../../FormalMathArchive/Problems/CapSetProblem.lean).
 
-Currently verified in CI (`zero sorry`):
+Currently verified in CI (no unproven placeholders):
 - Concrete $\mathbb{F}_3$ arithmetic (`Z3`) and vector space `VecF3 n`.
 - `is3AP_iff_sum_zero`: Machine-checked proof that three vectors in $\mathbb{F}_3^n$ satisfy $x + z = 2y$ iff $x + y + z = 0$.
 - `capSet_subset`: Every subset of a cap set is a cap set.
-- `dim1_cap_size_two`: Explicit cap set of size $2$ in $\mathbb{F}_3^1$ (`{0, 1}`), verified cap-free.
-- `dim1_no_cap_size_three`: Machine-checked proof that all of $\mathbb{F}_3^1$ (size $3$) is **not** a cap set, establishing $\max |A| = 2$ for $n = 1$.
+- `dim1_cap_size_two` and `dim1_all_not_capSet`: Complete machine-checked proof that the maximum cap set in $\mathbb{F}_3^1$ has size $2$.
