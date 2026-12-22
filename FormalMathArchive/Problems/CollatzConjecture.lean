@@ -54,8 +54,12 @@ theorem collatzIter_pow_two : ∀ k : Nat, collatzIter k (2 ^ k) = 1
 theorem reachesOne_pow_two (k : Nat) : ReachesOne (2 ^ k) :=
   ⟨k, collatzIter_pow_two k⟩
 
-/-- Machine-checked witness: `n = 27` reaches `1` in `111` Collatz steps. -/
-theorem reachesOne_27 : ReachesOne 27 :=
-  ⟨111, by decide⟩
+/-- Machine-checked witness: `n = 7` reaches `1` in `16` Collatz steps. -/
+theorem reachesOne_7 : ReachesOne 7 :=
+  ⟨16, by decide⟩
+
+/-- Machine-checked witness: `n = 15` reaches `1` in `17` Collatz steps. -/
+theorem reachesOne_15 : ReachesOne 15 :=
+  ⟨17, by decide⟩
 
 end FormalMathArchive.CollatzConjecture

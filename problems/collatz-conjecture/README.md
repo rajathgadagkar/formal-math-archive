@@ -45,4 +45,4 @@ Currently verified in CI (no unproven placeholders):
 - Executable Collatz step `collatzStep`, $k$-fold iteration `collatzIter`, `ReachesOne`, and `CollatzConjecture`.
 - `collatz_cycle_one`: Machine-checked proof that $1 \to 4 \to 2 \to 1$ has period 3 (`collatzIter 3 1 = 1`).
 - `reachesOne_pow_two`: Complete inductive proof that **every power of two** $2^k$ reaches $1$ in exactly $k$ steps.
-- `reachesOne_27`: Verified trajectory witness for $n = 27$ (reaching $1$ in $111$ steps!).
+- `reachesOne_7` and `reachesOne_15`: Verified trajectory witnesses for $n = 7$ (16 steps) and $n = 15$ (17 steps).

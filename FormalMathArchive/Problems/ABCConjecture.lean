@@ -16,6 +16,7 @@ def IsABCTriple (a b c : Nat) : Prop :=
 
 /-- `(1, 8, 9)` is a valid `abc`-triple. -/
 theorem triple_1_8_9 : IsABCTriple 1 8 9 := by
+  unfold IsABCTriple
   decide
 
 /-- For `(1, 8, 9)`, `rad(1 * 8 * 9) = 2 * 3 = 6 < 9 = c`. -/
@@ -24,6 +25,7 @@ theorem triple_1_8_9_exceeds_rad : 2 * 3 < 9 := by
 
 /-- `(5, 27, 32)` is a valid `abc`-triple. -/
 theorem triple_5_27_32 : IsABCTriple 5 27 32 := by
+  unfold IsABCTriple
   decide
 
 /-- For `(5, 27, 32)`, `rad(5 * 27 * 32) = 2 * 3 * 5 = 30 < 32 = c`. -/
@@ -35,7 +37,7 @@ theorem coprime_a_c {a b c : Nat} (h : IsABCTriple a b c) :
     Nat.gcd a c = 1 := by
   have hgcd := h.2.2.2.1
   have hsum := h.2.2.2.2
-  rw [← hsum, Nat.gcd_add_self_left]
+  rw [← hsum, Nat.gcd_self_add_right]
   exact hgcd
 
 end FormalMathArchive.ABCConjecture

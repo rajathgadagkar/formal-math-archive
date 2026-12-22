@@ -34,14 +34,17 @@ def congruentCurve : WeierstrassCurve :=
 
 /-- `y^2 = x^3 - x` is non-singular (`Δ = 64 ≠ 0`). -/
 theorem congruent_curve_nonsingular : isNonSingular congruentCurve := by
+  unfold isNonSingular discriminant congruentCurve
   decide
 
 /-- `(0, 0)` lies on `y^2 = x^3 - x`. -/
 theorem origin_on_congruent_curve : onCurve congruentCurve 0 0 := by
+  unfold onCurve congruentCurve
   decide
 
 /-- `(1, 0)` lies on `y^2 = x^3 - x`. -/
 theorem unit_on_congruent_curve : onCurve congruentCurve 1 0 := by
+  unfold onCurve congruentCurve
   decide
 
 /-- Abstract rank part of the Birch and Swinnerton-Dyer Conjecture. -/

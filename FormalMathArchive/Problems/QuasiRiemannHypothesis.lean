@@ -1,3 +1,5 @@
+import FormalMathArchive.Problems.RiemannHypothesis
+
 /-!
 # Quasi-Riemann Hypothesis — Half-Plane Bounds & Implication from RH
 
@@ -9,8 +11,6 @@ for non-trivial zeros of `ζ(s)` and proves:
 
 All theorems in this file are completely proved without unproven placeholders.
 -/
-
-import FormalMathArchive.Problems.RiemannHypothesis
 
 namespace FormalMathArchive.QuasiRiemannHypothesis
 
