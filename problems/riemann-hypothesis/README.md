@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Proved** *(November 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External multi-kernel Lean 4 proof verified Nov 2026)* |
 | **Lean Module** | [`FormalMathArchive.Problems.RiemannHypothesis`](../../FormalMathArchive/Problems/RiemannHypothesis.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1qaaum9dkUTPPGKQU5DI-rq0d5eOflQf1/view) |
 
 ---
 

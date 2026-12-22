@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Rank part claimed Dec 2026; Refined formula open)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalization under initial review)* |
 | **Lean Module** | [`FormalMathArchive.Problems.BirchSwinnertonDyer`](../../FormalMathArchive/Problems/BirchSwinnertonDyer.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1dlPMUh8Rd2k5uok_7B6WXxyM8Szt0gIF/view) |
 
 ---
 

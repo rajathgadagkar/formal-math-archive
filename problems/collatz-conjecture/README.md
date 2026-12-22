@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Open** |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.CollatzConjecture`](../../FormalMathArchive/Problems/CollatzConjecture.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1FMD8TV34ugMGa22G6L-pqvFstVc5cb3s/view) |
 
 ---
 

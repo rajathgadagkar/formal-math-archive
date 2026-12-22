@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Forced 3D blow-up claimed Sep 2026; Clay Institute review pending)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(Partial external Lean 4 formalizations under review)* |
 | **Lean Module** | [`FormalMathArchive.Problems.NavierStokes`](../../FormalMathArchive/Problems/NavierStokes.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1KqldMSfPYaw657kFLEbMgfPzjjmtC7RH/view) |
 
 ---
 

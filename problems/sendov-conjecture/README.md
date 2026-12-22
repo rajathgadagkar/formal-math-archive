@@ -6,7 +6,7 @@
 | **Year Posed** | 1958 (Blagovest Sendov) |
 | **Mathematical Status** | **Proved** *(Lech Mazur, 2026; Formalized in Lean 4, August 2026)* |
 | **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026 — `Sendov.sendov`)* |
-| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1YGtbBzD8oVnJlNRTgGfnPpeEBHEmdjEU/view) |
 | **Lean Module** | [`FormalMathArchive.Problems.SendovConjecture`](../../FormalMathArchive/Problems/SendovConjecture.lean) |
 
 ---

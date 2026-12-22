@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Open** *(Millennium Prize Problem)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.PvsNP`](../../FormalMathArchive/Problems/PvsNP.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1x9vO7FCUrTDIln6lK54WNYwBQ0d3G7tS/view) |
 
 ---
 

@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Proved** *(Grigori Perelman, 2002–2003)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(Full Lean 4 formalization in progress)* |
 | **Lean Module** | [`FormalMathArchive.Problems.PoincareConjecture`](../../FormalMathArchive/Problems/PoincareConjecture.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/14rFjgM7LZ2PO_wwia2OmNrsYSYLl1eYz/view) |
 
 ---
 
