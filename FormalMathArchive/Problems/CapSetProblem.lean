@@ -71,22 +71,26 @@ theorem dim1_cap_size_two :
     | inl hxy =>
       apply hxy
       funext i
+      have hiLt := i.isLt
       have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hxv, hyv]
     | inr hyz =>
       apply hyz
       funext i
+      have hiLt := i.isLt
       have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hyv, hzv]
   · cases hne with
     | inl hxy =>
       apply hxy
       funext i
+      have hiLt := i.isLt
       have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hxv, hyv]
     | inr hyz =>
       apply hyz
       funext i
+      have hiLt := i.isLt
       have hi : i = ⟨0, by decide⟩ := Fin.ext (by omega)
       rw [hi, hyv, hzv]
 
@@ -103,6 +107,6 @@ theorem dim1_all_not_capSet : ¬ IsCapSet (fun _ : VecF3 1 => True) := by
     have h0 : x ⟨0, by decide⟩ = y ⟨0, by decide⟩ := congrFun heq ⟨0, by decide⟩
     cases h0
   · intro i
-    decide
+    rfl
 
 end FormalMathArchive.CapSetProblem
