@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Dec 2026 explicit-bound preprint & partial Lean 4 formalization)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.ABCConjecture`](../../FormalMathArchive/Problems/ABCConjecture.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1Lde5scXo4uEmihkx_NdrJCD_MkSXmbKH/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Proved** *(Wiles & Taylor, 1995; Full Lean 4 verification, September 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External full Lean 4 proof verified Sep 2026)* |
 | **Lean Module** | [`FormalMathArchive.Problems.FermatsLastTheorem`](../../FormalMathArchive/Problems/FermatsLastTheorem.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1VAllRsvPI608DSE31HkQ9fpl8EnB9fI_/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

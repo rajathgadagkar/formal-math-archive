@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Refutation claimed via $2^{o(n)}$ 3-SAT algorithms, October 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations under active community review)* |
 | **Lean Module** | [`FormalMathArchive.Problems.ExponentialTimeHypothesis`](../../FormalMathArchive/Problems/ExponentialTimeHypothesis.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1CdW0uzGnFgiP3wxMUKOXM1B7cXKRVsgR/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

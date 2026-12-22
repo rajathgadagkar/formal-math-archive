@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *($\mathrm{VP} \neq \mathrm{VNP}$ outside char $2$, November 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations under review)* |
 | **Lean Module** | [`FormalMathArchive.Problems.VPvsVNP`](../../FormalMathArchive/Problems/VPvsVNP.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1QiayFC924DoXHIuHm6dW667nYgWxCrzx/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

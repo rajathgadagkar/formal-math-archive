@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Proved** *(Superseded by the full November 2026 proof of RH)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations available)* |
 | **Lean Module** | [`FormalMathArchive.Problems.QuasiRiemannHypothesis`](../../FormalMathArchive/Problems/QuasiRiemannHypothesis.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1PbBKzo36mu8wbpXGrXFvXaXJvmfZv8FA/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

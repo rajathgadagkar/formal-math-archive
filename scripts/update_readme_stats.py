@@ -70,7 +70,7 @@ def validate_catalog(problems: list[dict]) -> list[str]:
             errors.append(f"{pid}: invalid dossier_status '{entry['dossier_status']}'")
 
         if entry["dossier_status"] == "Complete":
-            for fname in ("README.md", "metadata.json", "proof.md", "audit.md", "proof.tex"):
+            for fname in ("README.md", "metadata.json", "proof.md", "audit.md", "proof.tex", "proof.pdf"):
                 fpath = ROOT / "problems" / pid / fname
                 if not fpath.exists():
                     errors.append(f"{pid}: marked Complete but missing {fpath.relative_to(ROOT)}")

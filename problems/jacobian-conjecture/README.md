@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Partially Resolved** *(Disproved for $n \ge 3$ in July 2026; Planar $n = 2$ Open)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.JacobianConjecture`](../../FormalMathArchive/Problems/JacobianConjecture.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1v0_ZA9ERfjWgDUlYi9J9YH02Mvub4RzM/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 

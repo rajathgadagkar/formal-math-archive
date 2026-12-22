@@ -6,7 +6,7 @@
 | **Year Posed** | 1971 (Pellegrino / Meshulam / Erdős–Turán lineage) |
 | **Mathematical Status** | **Proved** *(Ellenberg & Gijswijt, 2016)* |
 | **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026)* |
-| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1LgPmPSUjKP-fl6Q8Vodd73uH8p2qS22K/view) |
+| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 | **Lean Module** | [`FormalMathArchive.Problems.CapSetProblem`](../../FormalMathArchive/Problems/CapSetProblem.lean) |
 
 ---

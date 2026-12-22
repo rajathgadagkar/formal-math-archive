@@ -6,7 +6,7 @@
 | **Year Posed** | 1933 (Karol Borsuk) |
 | **Mathematical Status** | **Disproved** *($d \ge 64$, 1993–2013; Discrete Conj. 3 refuted in Lean 4, Mid-2026; $d = 4$ Open)* |
 | **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Discrete Borsuk Conj. 3 verified Dec 22, 2026)* |
-| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1ha9S8L4-Wsz1TFSGwjMQqxwBmUg0zm-q/view) |
+| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 | **Lean Module** | [`FormalMathArchive.Problems.BorsukConjecture`](../../FormalMathArchive/Problems/BorsukConjecture.lean) |
 
 ---

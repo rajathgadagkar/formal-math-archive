@@ -7,7 +7,7 @@
 | **Mathematical Status** | **Disproved** *(May 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(Full Lean 4 formalization underway)* |
 | **Lean Module** | [`FormalMathArchive.Problems.ErdosUnitDistance`](../../FormalMathArchive/Problems/ErdosUnitDistance.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (Drive)](https://drive.google.com/file/d/1xpdFAB_vJ-UzIwexOJ59swIEWNb2IOl3/view) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
 
 ---
 
