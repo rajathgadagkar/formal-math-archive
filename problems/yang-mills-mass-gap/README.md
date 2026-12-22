@@ -13,7 +13,10 @@
 ## 1. Statement of the Problem
 
 > **Yang–Mills Existence and Mass Gap (Jaffe–Witten, 2000):** Prove that for any compact simple gauge group $G$ (such as $\mathrm{SU}(2)$ or $\mathrm{SU}(3)$), a non-trivial quantum Yang–Mills theory exists on $\mathbb{R}^4$ satisfying the Wightman / Osterwalder–Schrader axioms and has a strictly positive **mass gap** $\Delta > 0$—meaning the Hamiltonian $H \ge 0$ has a unique vacuum state $|0\rangle$ with $H|0\rangle = 0$ and no spectrum in the open interval $(0, \Delta)$:
-> $$\operatorname{spec}(H) \subseteq \{0\} \cup [\Delta, \infty).$$
+>
+> ```math
+> \operatorname{spec}(H) \subseteq \{0\} \cup [\Delta, \infty).
+> ```
 
 ---
 

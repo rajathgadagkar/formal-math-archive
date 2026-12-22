@@ -43,20 +43,44 @@ Let $f(x) = \sum_{i=0}^d c_i x^i \in k[x]$ satisfy $f'(x) = c \in k^\times$. The
 By the **Białynicki-Birula–Rosenlicht Theorem** (1962), any injective polynomial map $F : \mathbb{C}^n \to \mathbb{C}^n$ is automatically a polynomial automorphism. Thus it suffices to prove $F$ is **injective**.
 
 Suppose for contradiction that $F(a) = F(b)$ for two distinct points $a \neq b \in \mathbb{C}^n$. Write $v = b - a \neq 0$, and consider the univariate quadratic map along the line through $a$ and $b$:
-$$g(t) := F(a + tv) - F(a) \quad (t \in \mathbb{C}).$$
+
+```math
+g(t) := F(a + tv) - F(a) \quad (t \in \mathbb{C}).
+```
+
 Because $\deg F \le 2$, Taylor's formula around $t = 0$ terminates at degree $2$:
-$$g(t) = t \cdot J(F)(a) v + t^2 \cdot q,$$
+
+```math
+g(t) = t \cdot J(F)(a) v + t^2 \cdot q,
+```
+
 for some constant vector $q \in \mathbb{C}^n$. Differentiating gives:
-$$g'(t) = J(F)(a + tv) v = J(F)(a) v + 2t \cdot q.$$
+
+```math
+g'(t) = J(F)(a + tv) v = J(F)(a) v + 2t \cdot q.
+```
+
 Now use $F(b) = F(a)$, i.e., $g(1) = 0$:
-$$0 = g(1) = J(F)(a) v + q \implies q = -J(F)(a) v.$$
+
+```math
+0 = g(1) = J(F)(a) v + q \implies q = -J(F)(a) v.
+```
+
 Evaluating $g'(t)$ at $t = \frac{1}{2}$ yields:
-$$J(F)\!\left(a + \frac{1}{2}v\right) v = g'\!\left(\frac{1}{2}\right) = J(F)(a) v + 2 \cdot \frac{1}{2} \cdot \bigl(-J(F)(a) v\bigr) = 0.$$
+
+```math
+J(F)\!\left(a + \frac{1}{2}v\right) v = g'\!\left(\frac{1}{2}\right) = J(F)(a) v + 2 \cdot \frac{1}{2} \cdot \bigl(-J(F)(a) v\bigr) = 0.
+```
+
 Since $v \neq 0$, the matrix $J(F)\!\left(a + \frac{1}{2}v\right)$ has a nonzero kernel, contradicting $\det J(F) \in \mathbb{C}^\times$! Therefore $F$ is injective, and hence a polynomial automorphism. $\blacksquare$
 
 ### Theorem 4: Dimension Lifting of the July 2026 $\mathbb{C}^3$ Counterexamples
 Given any non-bijective polynomial map $F : \mathbb{C}^3 \to \mathbb{C}^3$ with $\det J(F) = 1$, for every $n \ge 3$ the lifted map
-$$\widetilde{F}(x_1, x_2, x_3, x_4, \dots, x_n) = \bigl(F(x_1, x_2, x_3), x_4, \dots, x_n\bigr)$$
+
+```math
+\widetilde{F}(x_1, x_2, x_3, x_4, \dots, x_n) = \bigl(F(x_1, x_2, x_3), x_4, \dots, x_n\bigr)
+```
+
 has block-diagonal Jacobian $\operatorname{diag}(J(F), I_{n-3})$, so $\det J(\widetilde{F}) = \det J(F) = 1$, while $\widetilde{F}$ fails to be bijective (verified formally in `dimension_lifting_counterexample`). Hence $\mathrm{JC}_n$ is false for all $n \ge 3$. $\blacksquare$
 
 ---

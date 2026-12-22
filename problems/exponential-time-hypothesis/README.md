@@ -14,7 +14,9 @@
 
 For each integer $k \ge 3$, let $s_k$ be the infimum of all real numbers $\delta > 0$ such that $k$-SAT on $n$ variables can be solved in time $O(2^{\delta n})$:
 
-$$s_k = \inf \bigl\{ \delta > 0 : k\text{-SAT} \in \mathrm{DTIME}(2^{\delta n}) \bigr\}.$$
+```math
+s_k = \inf \bigl\{ \delta > 0 : k\text{-SAT} \in \mathrm{DTIME}(2^{\delta n}) \bigr\}.
+```
 
 > **Exponential Time Hypothesis (ETH):** $s_3 > 0$. Equivalently, 3-SAT cannot be solved in sub-exponential time $2^{o(n)}$.
 >

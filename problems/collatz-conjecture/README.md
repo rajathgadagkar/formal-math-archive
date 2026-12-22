@@ -13,7 +13,10 @@
 ## 1. Statement of the Problem
 
 Define the **Collatz map** $T : \mathbb{Z}_{>0} \to \mathbb{Z}_{>0}$ by:
-$$T(n) = \begin{cases} n / 2 & \text{if } n \text{ is even}, \\ 3n + 1 & \text{if } n \text{ is odd}. \end{cases}$$
+
+```math
+T(n) = \begin{cases} n / 2 & \text{if } n \text{ is even}, \\ 3n + 1 & \text{if } n \text{ is odd}. \end{cases}
+```
 
 > **Collatz Conjecture ($3n + 1$ Problem):** For every positive integer $n \ge 1$, there exists a finite number of steps $k \ge 0$ such that $T^{(k)}(n) = 1$.
 

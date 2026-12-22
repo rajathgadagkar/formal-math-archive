@@ -122,11 +122,11 @@
       "field": "Complex Analysis",
       "year_posed": 1958,
       "math_status": "Proved",
-      "lean_status": "Statement & Lemmas",
+      "lean_status": "Verified (Lean 4)",
       "external_lean_verified": true,
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.SendovConjecture",
-      "summary": "For a complex polynomial of degree >= 2 with all roots in the closed unit disk, every root has a critical point within distance 1. Proved and formalized in Lean 4 in August 2026."
+      "summary": "For a complex polynomial of degree >= 2 with all roots in the closed unit disk, every root has a critical point within distance 1. Proved and independently verified in Lean 4 (Sendov.sendov, standard axioms only)."
     },
     {
       "id": "poincare-conjecture",
@@ -148,11 +148,11 @@
       "field": "Additive Combinatorics",
       "year_posed": 1971,
       "math_status": "Proved",
-      "lean_status": "Statement & Lemmas",
+      "lean_status": "Verified (Lean 4)",
       "external_lean_verified": true,
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.CapSetProblem",
-      "summary": "Maximum size of a subset of F_3^n with no 3-term arithmetic progression is O(2.756^n). Proved via the slice-rank polynomial method by Ellenberg & Gijswijt (2016) and formally verified in Lean."
+      "summary": "Maximum size of a subset of F_3^n with no 3-term arithmetic progression is O(2.756^n). Proved via the slice-rank polynomial method by Ellenberg & Gijswijt (2016) and independently verified in zero-dependency Lean 4."
     },
     {
       "id": "erdos-unit-distance",
@@ -174,11 +174,11 @@
       "field": "Discrete & Convex Geometry",
       "year_posed": 1933,
       "math_status": "Disproved",
-      "lean_status": "Statement & Lemmas",
+      "lean_status": "Verified (Lean 4)",
       "external_lean_verified": true,
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.BorsukConjecture",
-      "summary": "Can every bounded set in R^d be partitioned into d + 1 pieces of smaller diameter? Disproved for d >= 64 (Kahn-Kalai 1993; Bondarenko/Jenrich 2013); Discrete Borsuk Conjecture 3 counterexample formalized in Lean 4 (2026); d = 4 remains open."
+      "summary": "Can every bounded set in R^d be partitioned into d + 1 pieces of smaller diameter? Disproved for d >= 64 (Kahn-Kalai 1993; Bondarenko/Jenrich 2013); Discrete Borsuk Conjecture 3 counterexample independently verified in Lean 4; d = 4 remains open."
     },
     {
       "id": "p-vs-np",

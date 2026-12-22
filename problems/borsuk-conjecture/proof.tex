@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+
+\newtheorem{theorem}{Theorem}
+
+\title{Borsuk's Conjecture and Discrete Borsuk Conjecture 3: Disproofs}
+\author{Formal Math Archive (Maintained by Rajath Gadagkar)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{Kahn--Kalai Disproof of Borsuk's Conjecture (1993)}
+\begin{theorem}[Kahn--Kalai]
+For sufficiently large $d$, $f(d) > (1.2)^{\sqrt{d}}$, refuting $f(d) = d + 1$.
+\end{theorem}
+\begin{proof}
+Let $p$ be a prime and $m = 4p$. For each $A \in \binom{[m]}{2p}$, define $u_A \in \{-1, +1\}^m$ by $(u_A)_i = 1$ iff $i \in A$, and let $v_A = u_A \otimes u_A \in \mathbb{R}^{m \times m}$. The set $X = \{v_A\}$ lies in an affine subspace of dimension $d = \binom{4p}{2}$ with $|X| = \frac{1}{2}\binom{4p}{2p}$ and squared distances
+\[
+\|v_A - v_B\|_2^2 = 2m^2 - 32(|A \cap B| - p)^2,
+\]
+maximized iff $|A \cap B| = p$. By the Frankl--Wilson Theorem, any smaller-diameter piece has size at most $\sum_{i=0}^{p-1}\binom{4p}{i}$, yielding $f(d) \ge \frac{1}{2}\binom{4p}{2p} / \sum_{i=0}^{p-1}\binom{4p}{i} > (1.2)^{\sqrt{d}}$.
+\end{proof}
+
+\section{Disproof of Discrete Borsuk Conjecture 3 (2026)}
+\begin{theorem}
+The set $S_A = \{(0,0), (1,0), (0,1), (3,5)\} \subset \mathbb{Z}^2$ satisfies $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$, yet $\operatorname{conv}(S_A)$ is not unimodularly equivalent to any lattice square $[0, m]^2$.
+\end{theorem}
+\begin{proof}
+By Pick's Theorem, $\operatorname{conv}(S_A)$ has area $4$ and $4$ boundary lattice points, hence $3$ interior lattice points and $7$ total lattice points. Since any unimodular image of $[0, m]^2$ has $(m+1)^2 \neq 7$ lattice points, no unimodular equivalence exists.
+\end{proof}
+
+\end{document}

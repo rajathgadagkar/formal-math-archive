@@ -5,7 +5,8 @@
 | **Domain** | Combinatorics & Discrete Geometry |
 | **Year Posed** | 1933 (Karol Borsuk) |
 | **Mathematical Status** | **Disproved** *($d \ge 64$, 1993–2013; Discrete Conj. 3 refuted in Lean 4, Mid-2026; $d = 4$ Open)* |
-| **Repo Lean 4 Status** | `Statement & Lemmas` *(Full Lean 4 verification of Discrete Conj. 3 in progress via Colab)* |
+| **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Discrete Borsuk Conj. 3 verified Dec 22, 2026)* |
+| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) |
 | **Lean Module** | [`FormalMathArchive.Problems.BorsukConjecture`](../../FormalMathArchive/Problems/BorsukConjecture.lean) |
 
 ---
@@ -35,31 +36,62 @@ We prove that $f(d)$ grows **super-polynomially** in $d$ ($f(d) > (1.2)^{\sqrt{d
 
 ### Step 1: The Frankl–Wilson Modular Intersection Theorem (1981)
 > **Theorem (Frankl–Wilson):** Let $p$ be a prime, $m = 4p$, and let $\mathcal{F} \subseteq \binom{[m]}{2p}$ be a family of $2p$-element subsets of $\{1, \dots, 4p\}$ such that no two sets $A, B \in \mathcal{F}$ satisfy $|A \cap B| = p$. Then
-> $$|\mathcal{F}| \le \sum_{i=0}^{p-1} \binom{4p}{i}.$$
+>
+> ```math
+> |\mathcal{F}| \le \sum_{i=0}^{p-1} \binom{4p}{i}.
+> ```
 
 *(Proof idea: For each $A \in \mathcal{F}$, consider the multilinear polynomial $f_A(x) = \prod_{j=0}^{p-1} (\langle x, \mathbf{1}_A \rangle - j) \pmod p$ reduced via $x_i^2 = x_i$ on $\{0, 1\}^{4p}$. For $A \in \mathcal{F}$, $f_A(\mathbf{1}_A) = \prod_{j=0}^{p-1}(2p - j) \not\equiv 0 \pmod p$, whereas for $B \neq A$ in $\mathcal{F}$, $|A \cap B| \neq p$ implies either $|A \cap B| \equiv 0, 1, \dots, p-1 \pmod p$ or $|A \cap B| = 0$, forcing $f_A(\mathbf{1}_B) \equiv 0 \pmod p$. Thus $\{f_A\}_{A \in \mathcal{F}}$ are linearly independent over $\mathbb{F}_p$ inside the space of multilinear polynomials of degree $\le p - 1$, whose dimension is $\sum_{i=0}^{p-1} \binom{4p}{i}$.)*
 
 ### Step 2: Embedding into $\mathbb{R}^d$ via Tensor Squares
 Let $p$ be a prime and set $m = 4p$. For every $2p$-subset $A \in \binom{[m]}{2p}$, define the sign vector $u_A \in \{-1, +1\}^m$ by $(u_A)_i = 1$ if $i \in A$ and $-1$ if $i \notin A$. Note that:
-$$\langle u_A, u_B \rangle = 4|A \cap B| - 4p.$$
+
+```math
+\langle u_A, u_B \rangle = 4|A \cap B| - 4p.
+```
+
 Now lift each $u_A$ to its **tensor square** (outer product) $v_A = u_A \otimes u_A \in \mathbb{R}^{m \times m}$, whose coordinates are $(v_A)_{ij} = (u_A)_i (u_A)_j$. Because $v_A$ is symmetric and has constant diagonal $(v_A)_{ii} = 1$, all points $\{v_A\}$ lie in an affine subspace of dimension
-$$d = \binom{m}{2} = \binom{4p}{2}.$$
+
+```math
+d = \binom{m}{2} = \binom{4p}{2}.
+```
+
 Let $X = \{v_A : A \in \binom{[m]}{2p}\} \subset \mathbb{R}^d$. Since $v_A = v_{[m] \setminus A}$, we have $|X| = \frac{1}{2}\binom{4p}{2p}$.
 
 ### Step 3: Diameter and Orthogonal Pairs
 Every $v_A$ has constant squared norm $\|v_A\|_2^2 = m^2$, and the inner product between any two points is:
-$$\langle v_A, v_B \rangle = \langle u_A, u_B \rangle^2 = 16(|A \cap B| - p)^2 \ge 0.$$
+
+```math
+\langle v_A, v_B \rangle = \langle u_A, u_B \rangle^2 = 16(|A \cap B| - p)^2 \ge 0.
+```
+
 Therefore, the squared Euclidean distance is:
-$$\|v_A - v_B\|_2^2 = 2m^2 - 2\langle v_A, v_B \rangle = 2m^2 - 32(|A \cap B| - p)^2.$$
+
+```math
+\|v_A - v_B\|_2^2 = 2m^2 - 2\langle v_A, v_B \rangle = 2m^2 - 32(|A \cap B| - p)^2.
+```
+
 This distance is **maximized** (attaining $\operatorname{diam}(X) = \sqrt{2}\,m$) **if and only if** $|A \cap B| = p$!
 
 ### Step 4: Exponential Lower Bound on Partition Size
 Suppose $X$ is partitioned into $k$ pieces $X_1, \dots, X_k$, each of diameter strictly less than $\operatorname{diam}(X)$. Then no piece $X_r$ can contain two points $v_A, v_B$ with $|A \cap B| = p$. By the Frankl–Wilson Theorem (Step 1), each piece has size at most:
-$$|X_r| \le \sum_{i=0}^{p-1} \binom{4p}{i}.$$
+
+```math
+|X_r| \le \sum_{i=0}^{p-1} \binom{4p}{i}.
+```
+
 Consequently, the number of pieces must satisfy:
-$$f(d) \ge k \ge \frac{|X|}{\sum_{i=0}^{p-1} \binom{4p}{i}} = \frac{\frac{1}{2}\binom{4p}{2p}}{\sum_{i=0}^{p-1} \binom{4p}{i}}.$$
+
+```math
+f(d) \ge k \ge \frac{|X|}{\sum_{i=0}^{p-1} \binom{4p}{i}} = \frac{\frac{1}{2}\binom{4p}{2p}}{\sum_{i=0}^{p-1} \binom{4p}{i}}.
+```
+
 Using Stirling's approximation, $\binom{4p}{2p} \approx \frac{2^{4p}}{\sqrt{2\pi p}}$ while $\sum_{i=0}^{p-1} \binom{4p}{i} \le 2^{4p \cdot H(1/4)}$ where $H(1/4) \approx 0.81128$, giving:
-$$f(d) \ge c \cdot 2^{4p(1 - H(1/4))} \approx c \cdot (1.688)^p.$$
+
+```math
+f(d) \ge c \cdot 2^{4p(1 - H(1/4))} \approx c \cdot (1.688)^p.
+```
+
 Since $d = \binom{4p}{2} < 8p^2$ (so $p > \sqrt{d / 8}$), we get $f(d) > (1.2)^{\sqrt{d}}$ for all sufficiently large $d$ (specifically $f(d) > d + 1$ for $p \ge 17$, i.e., $d \ge 2015$). $\blacksquare$
 
 ---
@@ -69,7 +101,11 @@ Since $d = \binom{4p}{2} < 8p^2$ (so $p > \sqrt{d / 8}$), we get $f(d) > (1.2)^{
 Conjecture 3 of Brose et al. (2025) asserted that for a bounded lattice set $S \subset \mathbb{Z}^d$, the discrete Borsuk number $\beta_{\mathbb{Z}}(S)$ equals $2^d$ **if and only if** $\operatorname{conv}(S)$ is unimodularly equivalent to a lattice $d$-cube $[0, m]^d$.
 
 **Counterexample in $d = 2$:** Take the 4-point set
-$$S_A = \bigl\{ p_0 = (0, 0), \; p_1 = (1, 0), \; p_2 = (0, 1), \; p_3 = (3, 5) \bigr\} \subset \mathbb{Z}^2.$$
+
+```math
+S_A = \bigl\{ p_0 = (0, 0), \; p_1 = (1, 0), \; p_2 = (0, 1), \; p_3 = (3, 5) \bigr\} \subset \mathbb{Z}^2.
+```
+
 1. **Discrete Borsuk number $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$:** Every pair among $\{p_0, p_1, p_2, p_3\}$ cannot be grouped so as to strictly reduce the lattice-diameter bound without isolating all 4 points, forcing $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$.
 2. **Not unimodularly equivalent to any lattice square $[0, m]^2$:** A unimodular transformation $x \mapsto Ux + t$ ($U \in \mathrm{GL}_2(\mathbb{Z})$) preserves the number of integer lattice points $|\operatorname{conv}(S) \cap \mathbb{Z}^2|$. Any lattice square $[0, m]^2$ contains $(m + 1)^2 \in \{1, 4, 9, 16, \dots\}$ integer points. By Pick's Theorem (or direct enumeration), the convex hull $\operatorname{conv}(S_A)$ is the quadrilateral with vertices $(0,0), (1,0), (3,5), (0,1)$, which has area $A = \frac{1}{2}(1 \cdot 5 + 1 \cdot 3) = 4$ and $B = 4$ boundary lattice points, hence $I = A - B/2 + 1 = 3$ interior lattice points ($(1,1), (1,2), (2,3)$), for a total of $I + B = 7$ lattice points. Since $7$ is not a perfect square $(m + 1)^2$, $\operatorname{conv}(S_A)$ is not unimodularly equivalent to any square $[0, m]^2$. $\blacksquare$
 

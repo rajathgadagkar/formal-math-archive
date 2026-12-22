@@ -14,16 +14,23 @@
 
 For complex numbers $s \in \mathbb{C}$ with $\Re(s) > 1$, the **Riemann zeta function** is defined by the Dirichlet series and Euler product:
 
-$$\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \text{ prime}} \frac{1}{1 - p^{-s}}.$$
+```math
+\zeta(s) = \sum_{n=1}^{\infty} \frac{1}{n^s} = \prod_{p \text{ prime}} \frac{1}{1 - p^{-s}}.
+```
 
 Via analytic continuation, $\zeta(s)$ extends to a meromorphic function on all of $\mathbb{C}$ with a single simple pole at $s = 1$ (of residue $1$), satisfying the functional equation:
 
-$$\xi(s) = \xi(1 - s), \quad \text{where } \xi(s) = \frac{1}{2} s(s - 1)\pi^{-s/2}\Gamma\!\left(\frac{s}{2}\right)\zeta(s).$$
+```math
+\xi(s) = \xi(1 - s), \quad \text{where } \xi(s) = \frac{1}{2} s(s - 1)\pi^{-s/2}\Gamma\!\left(\frac{s}{2}\right)\zeta(s).
+```
 
 The **trivial zeros** of $\zeta(s)$ occur at the negative even integers $s = -2, -4, -6, \dots$ (canceling the poles of $\Gamma(s/2)$). All other zeros—the **non-trivial zeros**—lie inside the **critical strip** $0 < \Re(s) < 1$ and are symmetric about both the real axis and the **critical line** $\Re(s) = \frac{1}{2}$.
 
 > **Riemann Hypothesis (RH):** Every non-trivial zero $\rho$ of $\zeta(s)$ satisfies
-> $$\Re(\rho) = \frac{1}{2}.$$
+>
+> ```math
+> \Re(\rho) = \frac{1}{2}.
+> ```
 
 ---
 
@@ -45,7 +52,9 @@ The **trivial zeros** of $\zeta(s)$ occur at the negative even integers $s = -2,
 
 The location of the zeros of $\zeta(s)$ governs the exact error term in the distribution of prime numbers. Specifically, RH is equivalent to the sharpest possible error bound in the Prime Number Theorem:
 
-$$\pi(x) = \operatorname{Li}(x) + O\!\left(\sqrt{x}\log x\right),$$
+```math
+\pi(x) = \operatorname{Li}(x) + O\!\left(\sqrt{x}\log x\right),
+```
 
 where $\operatorname{Li}(x) = \int_2^x \frac{dt}{\ln t}$. Beyond prime counting, RH and Dirichlet GRH unlock unconditional bounds across analytic number theory, primality testing (deterministic polynomial-time Miller's test), class group bounds, and spectral geometry.
 

@@ -6,9 +6,17 @@
   "proposer": "Blagovest Sendov",
   "math_status": "Proved",
   "resolution_date": "2026-08-01",
-  "lean_status": "Statement & Lemmas",
+  "lean_status": "Verified (Lean 4)",
   "external_lean_verified": true,
   "lean_module": "FormalMathArchive.Problems.SendovConjecture",
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_artifacts": []
+  "verification": {
+    "verified_by": "Rajath Gadagkar",
+    "verified_at": "2026-12-22T08:25:52Z",
+    "toolchain": "leanprover/lean4:v4.34.0-rc1",
+    "commit_sha": "1ddea92d89f951a0a7cbbffa6c267cf7e6640b1d",
+    "headline_theorem": "Sendov.sendov",
+    "bundle": "lean-bundles/sendov-conjecture-1ddea92.tar.zst",
+    "sha256": "eda3379eb904f432f4ceee68afad7e5556781e91994d341550292096f3d6357d"
+  }
 }

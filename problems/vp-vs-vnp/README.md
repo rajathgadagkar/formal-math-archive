@@ -15,7 +15,11 @@
 In algebraic complexity theory over a field $\mathbb{F}$:
 - **$\mathrm{VP}$ (Valiant's $\mathrm{P}$):** Families of multivariate polynomials $\{f_n\}$ of polynomially bounded degree that can be computed by **polynomial-size arithmetic circuits** (gates $+, \times$, field constants). The **determinant** $\det_n(X)$ lies in $\mathrm{VP}$.
 - **$\mathrm{VNP}$ (Valiant's $\mathrm{NP}$):** Families of polynomials $\{f_n\}$ expressible as exponential Boolean-hypercube sums of $\mathrm{VP}$ polynomials:
-  $$f_n(x) = \sum_{e \in \{0, 1\}^{m(n)}} g_n(x, e), \quad \{g_n\} \in \mathrm{VP}.$$
+
+  ```math
+  f_n(x) = \sum_{e \in \{0, 1\}^{m(n)}} g_n(x, e), \quad \{g_n\} \in \mathrm{VP}.
+  ```
+
   The **permanent** $\operatorname{perm}_n(X) = \sum_{\sigma \in S_n} \prod_{i=1}^n X_{i, \sigma(i)}$ is **$\mathrm{VNP}$-complete** whenever $\operatorname{char}(\mathbb{F}) \neq 2$.
 
 > **Valiant's Hypothesis ($\mathrm{VP}$ vs $\mathrm{VNP}$):** Over any field $\mathbb{F}$ with $\operatorname{char}(\mathbb{F}) \neq 2$, is $\mathrm{VP} \neq \mathrm{VNP}$?
@@ -35,8 +39,12 @@ In algebraic complexity theory over a field $\mathbb{F}$:
 
 ## 3. Why Characteristic 2 Is Excluded (Verified in This Repo)
 
-For a $2 \times 2$ matrix $M = \begin{pmatrix} a & b \\ c & d \end{pmatrix}$:
-$$\det(M) = ad - bc, \qquad \operatorname{perm}(M) = ad + bc.$$
+For a $2 \times 2$ matrix $M$ with entries $(a, b)$ in the first row and $(c, d)$ in the second row:
+
+```math
+\det(M) = ad - bc, \qquad \operatorname{perm}(M) = ad + bc.
+```
+
 Their difference is $\operatorname{perm}(M) - \det(M) = 2bc$, which is always even—hence $\det(M) \equiv \operatorname{perm}(M) \pmod 2$. Over $\mathbb{F}_2$, the permanent collapses to the determinant and is efficiently computable via Gaussian elimination.
 
 ---

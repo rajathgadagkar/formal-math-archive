@@ -14,7 +14,9 @@
 
 The motion of a 3D incompressible viscous fluid with velocity field $u(x, t) \in \mathbb{R}^3$, scalar pressure $p(x, t) \in \mathbb{R}$, kinematic viscosity $\nu > 0$, and external force $f(x, t)$ is governed by the **Navier–Stokes equations**:
 
-$$\frac{\partial u}{\partial t} + (u \cdot \nabla) u = -\nabla p + \nu \Delta u + f, \qquad \nabla \cdot u = 0.$$
+```math
+\frac{\partial u}{\partial t} + (u \cdot \nabla) u = -\nabla p + \nu \Delta u + f, \qquad \nabla \cdot u = 0.
+```
 
 > **Millennium Problem (Fefferman, 2000):** Either prove that for any smooth, divergence-free, rapidly decaying initial velocity $u_0$ on $\mathbb{R}^3$ (with $f = 0$), a smooth, globally defined finite-energy solution exists for all $t \ge 0$; **or** exhibit a smooth initial velocity $u_0$ (and/or smooth force $f$, depending on the exact problem variant) for which no smooth global solution exists (finite-time blow-up).
 
@@ -33,7 +35,11 @@ $$\frac{\partial u}{\partial t} + (u \cdot \nabla) u = -\nabla p + \nu \Delta u 
 ## 3. Scaling Supercriticality (Verified in This Repo)
 
 If $(u(x, t), p(x, t))$ solves the unforced Navier–Stokes equations, then for any $\lambda > 0$, the rescaled pair
-$$u_\lambda(x, t) = \lambda u(\lambda x, \lambda^2 t), \qquad p_\lambda(x, t) = \lambda^2 p(\lambda x, \lambda^2 t)$$
+
+```math
+u_\lambda(x, t) = \lambda u(\lambda x, \lambda^2 t), \qquad p_\lambda(x, t) = \lambda^2 p(\lambda x, \lambda^2 t)
+```
+
 is also a solution. In spatial dimension $d$, the kinetic energy $\|u_\lambda(\cdot, t)\|_{L^2(\mathbb{R}^d)}^2$ scales by $\lambda^{2 - d}$:
 - $d = 2$ (**critical**): $\lambda^{2 - 2} = \lambda^0 = 1$ (energy controls small scales!).
 - $d = 3$ (**supercritical**): $\lambda^{2 - 3} = \lambda^{-1} \to 0$ as $\lambda \to \infty$ (zooming into a singularity shrinks the energy, so energy conservation alone cannot prevent blow-up).

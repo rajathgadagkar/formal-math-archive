@@ -6,9 +6,16 @@
   "proposer": "Giuseppe Pellegrino",
   "math_status": "Proved",
   "resolution_date": "2016-05-16",
-  "lean_status": "Statement & Lemmas",
+  "lean_status": "Verified (Lean 4)",
   "external_lean_verified": true,
   "lean_module": "FormalMathArchive.Problems.CapSetProblem",
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_artifacts": []
+  "verification": {
+    "verified_by": "Rajath Gadagkar",
+    "verified_at": "2026-12-22T08:23:18Z",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "commit_sha": "41562ce9ce389172c5cd8a0ecd9b0a654a15deef",
+    "bundle": "lean-bundles/cap-set-problem-41562ce.tar.zst",
+    "sha256": "7994d2499f07c475c9fed3633b734f7562aa97144b2930b1fed0835b93a19c4d"
+  }
 }

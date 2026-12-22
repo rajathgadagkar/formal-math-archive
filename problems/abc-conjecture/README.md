@@ -17,7 +17,10 @@ For a positive integer $n$, let its **radical** $\operatorname{rad}(n)$ be the p
 An **$abc$-triple** is a triple of coprime positive integers $(a, b, c)$ satisfying $a + b = c$.
 
 > **$abc$ Conjecture (Masser–Oesterlé, 1985):** For every $\varepsilon > 0$, there exists a constant $K_\varepsilon > 0$ such that for all coprime positive integers $a + b = c$,
-> $$c < K_\varepsilon \cdot \operatorname{rad}(abc)^{1 + \varepsilon}.$$
+>
+> ```math
+> c < K_\varepsilon \cdot \operatorname{rad}(abc)^{1 + \varepsilon}.
+> ```
 
 Equivalently, for every $\varepsilon > 0$, only finitely many coprime triples $a + b = c$ satisfy $c > \operatorname{rad}(abc)^{1 + \varepsilon}$.
 

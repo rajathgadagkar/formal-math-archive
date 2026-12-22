@@ -13,7 +13,10 @@
 ## 1. Statement of the Problem
 
 > **Fermat's Last Theorem (FLT):** For every integer $n > 2$, there exist no positive integers $a, b, c \in \mathbb{Z}_{>0}$ such that
-> $$a^n + b^n = c^n.$$
+>
+> ```math
+> a^n + b^n = c^n.
+> ```
 
 ---
 
@@ -40,22 +43,46 @@ We prove the stronger statement: *the equation $x^4 + y^4 = z^2$ has no solution
 Suppose for contradiction that positive integer solutions exist, and choose one $(x, y, z)$ with **$z$ minimal**.
 1. **Coprimality:** If a prime $q$ divides $\gcd(x, y)$, then $q^4 \mid z^2 \implies q^2 \mid z$, so $(x/q, y/q, z/q^2)$ is a smaller solution, contradicting minimality of $z$. Hence $\gcd(x, y) = 1$, and $(x^2, y^2, z)$ is a **primitive Pythagorean triple**.
 2. **Parametrization:** Without loss of generality $x$ is odd and $y$ is even. By the classification of primitive Pythagorean triples, there exist coprime integers $u > v > 0$ of opposite parity such that:
-   $$x^2 = u^2 - v^2, \qquad y^2 = 2uv, \qquad z = u^2 + v^2.$$
+
+   ```math
+   x^2 = u^2 - v^2, \qquad y^2 = 2uv, \qquad z = u^2 + v^2.
+   ```
+
 3. **Second Pythagorean Triple:** From $x^2 + v^2 = u^2$ with $\gcd(u, v) = 1$ and $x$ odd, $v$ must be even and $u$ odd (since $x^2 \equiv 1 \pmod 4$ and $u^2 - v^2 \equiv 1 \pmod 4$). Thus $(x, v, u)$ is again a primitive Pythagorean triple, so there exist coprime integers $r > s > 0$ of opposite parity with:
-   $$x = r^2 - s^2, \qquad v = 2rs, \qquad u = r^2 + s^2.$$
+
+   ```math
+   x = r^2 - s^2, \qquad v = 2rs, \qquad u = r^2 + s^2.
+   ```
+
 4. **Descent:** Substituting into $y^2 = 2uv$ gives:
-   $$\left(\frac{y}{2}\right)^2 = \frac{2uv}{4} = u \cdot r \cdot s.$$
+
+   ```math
+   \left(\frac{y}{2}\right)^2 = \frac{2uv}{4} = u \cdot r \cdot s.
+   ```
+
    Because $\gcd(r, s) = 1$ and $u = r^2 + s^2$, the three positive integers $u, r, s$ are **pairwise coprime**. Since their product is a perfect square, each must individually be a perfect square:
-   $$r = a^2, \qquad s = b^2, \qquad u = c^2 \qquad (a, b, c \in \mathbb{Z}_{>0}).$$
+
+   ```math
+   r = a^2, \qquad s = b^2, \qquad u = c^2 \qquad (a, b, c \in \mathbb{Z}_{>0}).
+   ```
+
    Substituting into $u = r^2 + s^2$ yields:
-   $$a^4 + b^4 = c^2.$$
+
+   ```math
+   a^4 + b^4 = c^2.
+   ```
+
    Finally, $c \le c^2 = u < u^2 + v^2 = z$, contradicting the minimality of $z$! $\blacksquare$
 
 ### Part C: Odd Primes $p \ge 5$ (Frey–Ribet–Wiles–Taylor)
 Suppose $a^p + b^p = c^p$ has a primitive non-trivial solution for an odd prime $p \ge 5$. Since $a, b, c$ are pairwise coprime, one of them is even; by permuting and negating if needed, assume $2 \mid b$ and $a \equiv -1 \pmod 4$.
 
 1. **The Frey–Hellegouarch Curve:** Define the elliptic curve over $\mathbb{Q}$:
-   $$E : y^2 = x(x - a^p)(x + b^p).$$
+
+   ```math
+   E : y^2 = x(x - a^p)(x + b^p).
+   ```
+
    Its discriminant is $\Delta_E = 16(abc)^{2p}$, and a local Tate-algorithm calculation shows $E$ is **semistable** (only multiplicative reduction at primes dividing $abc$, and good reduction elsewhere) with conductor $N_E = \operatorname{rad}(abc)$ (adjusted by a bounded power of $2$).
 2. **Properties of the Mod-$p$ Galois Representation:** Let $\bar{\rho}_{E, p} : G_{\mathbb{Q}} \to \mathrm{GL}_2(\mathbb{F}_p)$ be the Galois action on the $p$-torsion $E[p]$.
    - By **Mazur's Theorem** on rational isogenies (1978), $\bar{\rho}_{E, p}$ is **irreducible** for $p \ge 5$.

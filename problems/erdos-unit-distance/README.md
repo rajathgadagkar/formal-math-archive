@@ -14,12 +14,17 @@
 
 Given a set $P$ of $n$ distinct points in the Euclidean plane $\mathbb{R}^2$, let $u(P)$ denote the number of unordered pairs $\{p, q\} \subset P$ at Euclidean distance $1$:
 
-$$u(P) = \bigl|\bigl\{\{p, q\} \subset P : \|p - q\|_2 = 1\bigr\}\bigr|.$$
+```math
+u(P) = \bigl|\bigl\{\{p, q\} \subset P : \|p - q\|_2 = 1\bigr\}\bigr|.
+```
 
 Let $u(n) = \max_{|P| = n} u(P)$.
 
 > **Erdős's Unit Distance Conjecture (1946):** Does $u(n)$ grow at most like the integer grid lower bound,
-> $$u(n) \le n^{1 + c / \log \log n}$$
+>
+> ```math
+> u(n) \le n^{1 + c / \log \log n}
+> ```
 > for some constant $c > 0$?
 
 ---

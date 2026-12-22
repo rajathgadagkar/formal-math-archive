@@ -4,6 +4,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.37.1-purple.svg)](lean-toolchain)
 [![Problems Tracked](https://img.shields.io/badge/Problems_Tracked-19-brightgreen.svg)](catalog/problems.json)
 [![Complete Dossiers](https://img.shields.io/badge/Complete_Dossiers-19%2F19-brightgreen.svg)](#problem-catalog-by-domain)
+[![Verified Lean 4](https://img.shields.io/badge/Independently_Verified_(Lean_4)-3%2F19-success.svg)](#problem-catalog-by-domain)
 
 An open, standalone library and verification archive of landmark problems and proofs across **Mathematics**, **Theoretical Computer Science**, **Mathematical Physics**, and the **Mathematical Sciences**—with a dedicated focus on both classical milestones and the historic wave of AI-assisted breakthroughs.
 
@@ -23,6 +24,7 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 | :--- | :---: |
 | **Total Problems Tracked** | **19** |
 | **Complete Dossiers (with CI-verified Lean 4 modules)** | **19 / 19** |
+| **Independently Verified Full Proofs (Lean 4 + Drive SHA-256)** | **3** *(Cap Set, Sendov, Discrete Borsuk)* |
 | **Domains Covered** | **6** |
 | **Proved / Disproved / Partially Resolved** | **9** |
 | **Proof Claimed (Under Community Review)** | **6** |
@@ -63,16 +65,16 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/sendov-conjecture/README.md) |
+| [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | **`Verified (Lean 4)`** | [Read](problems/sendov-conjecture/README.md) · [Proof](problems/sendov-conjecture/proof.md) · [Audit](problems/sendov-conjecture/audit.md) |
 | [**Poincaré Conjecture**](problems/poincare-conjecture/README.md) | Low-Dimensional Topology | 1904 | **Proved** *(2003)* | `Statement & Lemmas` | [Read](problems/poincare-conjecture/README.md) |
 
 ### Combinatorics & Discrete Geometry (3)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Cap Set Problem**](problems/cap-set-problem/README.md) | Additive Combinatorics | 1971 | **Proved** *(2016)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/cap-set-problem/README.md) |
+| [**Cap Set Problem**](problems/cap-set-problem/README.md) | Additive Combinatorics | 1971 | **Proved** *(2016)* | **`Verified (Lean 4)`** | [Read](problems/cap-set-problem/README.md) · [Proof](problems/cap-set-problem/proof.md) · [Audit](problems/cap-set-problem/audit.md) |
 | [**Erdős Unit Distance Problem**](problems/erdos-unit-distance/README.md) | Discrete Geometry | 1946 | **Disproved** *(May 2026)* | `Statement & Lemmas` | [Read](problems/erdos-unit-distance/README.md) |
-| [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete & Convex Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/borsuk-conjecture/README.md) |
+| [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete & Convex Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | **`Verified (Lean 4)`** *(Discrete Conj. 3)* | [Read](problems/borsuk-conjecture/README.md) · [Proof](problems/borsuk-conjecture/proof.md) · [Audit](problems/borsuk-conjecture/audit.md) |
 
 ### Theoretical Computer Science (4)
 

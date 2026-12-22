@@ -16,7 +16,10 @@ Let $\Sigma = \{0, 1\}$ be a finite alphabet, and let a **decision problem** (la
 
 - **$\mathrm{P}$ (Polynomial Time):** The class of languages $L$ decidable by a deterministic Turing machine in time $O(|x|^k)$ for some constant $k \ge 1$.
 - **$\mathrm{NP}$ (Nondeterministic Polynomial Time):** The class of languages $L$ for which there exists a deterministic polynomial-time verifier $V(x, w)$ and a polynomial $p$ such that:
-  $$x \in L \iff \exists w \in \Sigma^{\le p(|x|)}, \; V(x, w) = 1.$$
+
+  ```math
+  x \in L \iff \exists w \in \Sigma^{\le p(|x|)}, \; V(x, w) = 1.
+  ```
 
 Clearly $\mathrm{P} \subseteq \mathrm{NP}$ (a deterministic decider is a verifier that ignores its witness $w$).
 

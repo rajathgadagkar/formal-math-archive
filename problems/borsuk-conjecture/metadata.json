@@ -6,9 +6,17 @@
   "proposer": "Karol Borsuk",
   "math_status": "Disproved",
   "resolution_date": "1993-01-01",
-  "lean_status": "Statement & Lemmas",
+  "lean_status": "Verified (Lean 4)",
   "external_lean_verified": true,
   "lean_module": "FormalMathArchive.Problems.BorsukConjecture",
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_artifacts": []
+  "verification": {
+    "verified_by": "Rajath Gadagkar",
+    "verified_at": "2026-12-22T09:22:41Z",
+    "scope": "Discrete Borsuk Conjecture 3 Counterexample",
+    "toolchain": "leanprover/lean4:v4.30.0",
+    "commit_sha": "c03d9915394e6e4906f1447680ed62eda0a023b7",
+    "bundle": "lean-bundles/borsuk-discrete-conj3-c03d991.tar.zst",
+    "sha256": "c84cad07aea09bb4c5dab5e63c36810dec8685646bbcfebce02f3c2319690a4a"
+  }
 }

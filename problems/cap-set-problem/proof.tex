@@ -1,0 +1,54 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+
+\title{The Cap Set Problem: Complete Human-Readable Proof}
+\author{Formal Math Archive (Maintained by Rajath Gadagkar)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{theorem}[Ellenberg--Gijswijt, 2016]
+Every cap set $A \subseteq \mathbb{F}_3^n$ (containing no three distinct elements in arithmetic progression) satisfies
+\[
+|A| \le 3 \cdot c^n, \qquad c = \inf_{0 < t < 1} \frac{1 + t + t^2}{t^{2/3}} \approx 2.75510461 < 3.
+\]
+\end{theorem}
+
+\section{Slice Rank and the Diagonal Tensor Lemma}
+
+For a finite set $A$ and field $\mathbb{F}$, a tensor $T : A^3 \to \mathbb{F}$ has \emph{slice rank $1$} if it is nonzero and factors as $f(x)g(y,z)$, $f(y)g(x,z)$, or $f(z)g(x,y)$. The \emph{slice rank} $\operatorname{sr}(T)$ is the minimum number of slice-rank-$1$ tensors summing to $T$.
+
+\begin{lemma}[Tao, 2016]
+Let $\delta(x,y,z) = \mathbf{1}_{x=y=z}$ on $A^3$. Then $\operatorname{sr}(\delta) = |A|$.
+\end{lemma}
+
+\begin{proof}
+Clearly $\operatorname{sr}(\delta) \le |A|$ via $\delta(x,y,z) = \sum_{a \in A} \mathbf{1}_{x=a}\mathbf{1}_{y=z=a}$.
+Conversely, suppose $\delta$ decomposes into $r_1 + r_2 + r_3$ slices:
+\[
+\delta(x,y,z) = \sum_{i=1}^{r_1} f_i(x)g_i(y,z) + \sum_{j=1}^{r_2} h_j(y)p_j(x,z) + \sum_{k=1}^{r_3} q_k(z)s_k(x,y).
+\]
+Let $W = \{v \in \mathbb{F}^A : \sum_{x \in A} v(x) f_i(x) = 0 \text{ for all } 1 \le i \le r_1\}$. Then $\dim W \ge |A| - r_1$, so row reduction yields $v \in W$ with $|\operatorname{supp}(v)| \ge |A| - r_1$.
+Contracting the first coordinate against $v$ gives the diagonal matrix $M(y,z) = v(y)\mathbf{1}_{y=z}$, so $\operatorname{rank}(M) = |\operatorname{supp}(v)| \ge |A| - r_1$. Since $v \in W$, the first sum vanishes and $M$ is a sum of $r_2 + r_3$ rank-$1$ matrices, hence $\operatorname{rank}(M) \le r_2 + r_3$. Thus $|A| \le r_1 + r_2 + r_3$.
+\end{proof}
+
+\section{Proof of the Cap Set Theorem}
+
+\begin{proof}
+In $\mathbb{F}_3^n$, $x + z = 2y \iff x + y + z = 0$, so $A$ is a cap set iff $x + y + z = 0 \iff x = y = z$ on $A^3$. Consider the polynomial
+\[
+P(x,y,z) = \prod_{i=1}^n \bigl(1 - (x_i + y_i + z_i)^2\bigr) \in \mathbb{F}_3[x,y,z].
+\]
+On $A^3$, $P(x,y,z) = \mathbf{1}_{x+y+z=0} = \delta(x,y,z)$. Expanding $P$ into monomials $x^\alpha y^\beta z^\gamma$ with $\alpha,\beta,\gamma \in \{0,1,2\}^n$ gives $|\alpha| + |\beta| + |\gamma| \le 2n$, so at least one of $|\alpha|, |\beta|, |\gamma|$ is at most $2n/3$. Grouping by the low-degree factor yields
+\[
+|A| = \operatorname{sr}(\delta) = \operatorname{sr}(P|_{A^3}) \le 3 M_n, \qquad M_n = \bigl|\{\alpha \in \{0,1,2\}^n : |\alpha| \le 2n/3\}\bigr|.
+\]
+For any $t \in (0, 1)$, $M_n \le \sum_{\alpha \in \{0,1,2\}^n} t^{|\alpha| - 2n/3} = \bigl((1 + t + t^2)t^{-2/3}\bigr)^n$. Optimizing at $t^* = (\sqrt{33}-1)/8$ gives $|A| \le 3 \cdot (2.75510461)^n$.
+\end{proof}
+
+\end{document}
