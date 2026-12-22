@@ -6,7 +6,8 @@
 | **Year Posed** | 1971 (Pellegrino / Meshulam / Erdős–Turán lineage) |
 | **Mathematical Status** | **Proved** *(Ellenberg & Gijswijt, 2016)* |
 | **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026)* |
-| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
+| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) · [**Full Lean 4 Proof (`proofs/cap-set-problem/`)**](../../proofs/cap-set-problem/) |
+| **Credits** | Mathematical proof: **Jordan Ellenberg & Dion Gijswijt** (2016), building on **Croot–Lev–Pach** (2016) & **Terence Tao** (slice rank); Zero-dependency Lean 4 formalization: **Richord Li** (`fields-capset-lean4`); Original Lean 3 formalization: **Dahmen, Hölzl, & Lewis** (2019) |
 | **Lean Module** | [`FormalMathArchive.Problems.CapSetProblem`](../../FormalMathArchive/Problems/CapSetProblem.lean) |
 
 ---

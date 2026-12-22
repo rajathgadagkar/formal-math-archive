@@ -6,7 +6,8 @@
 | **Year Posed** | 1958 (Blagovest Sendov) |
 | **Mathematical Status** | **Proved** *(Lech Mazur, 2026; Formalized in Lean 4, August 2026)* |
 | **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026 — `Sendov.sendov`)* |
-| **Artifacts** | [Full Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Verification Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
+| **Artifacts** | [Proof Summary (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) · [**Full Lean 4 Proof & Docs (`proofs/sendov-conjecture/`)**](../../proofs/sendov-conjecture/) |
+| **Credits** | Conjecture: **Blagovest Sendov** (1958); Large-degree proof & expository digestion: **Terence Tao** (2020, 2026); Complete resolution: **Lech Mazur** (2026); Lean 4 formalization: **Terence Tao & contributors** (`teorth/sendov`) |
 | **Lean Module** | [`FormalMathArchive.Problems.SendovConjecture`](../../FormalMathArchive/Problems/SendovConjecture.lean) |
 
 ---

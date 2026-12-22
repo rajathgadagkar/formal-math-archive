@@ -65,16 +65,16 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | **`Verified (Lean 4)`** | [Read](problems/sendov-conjecture/README.md) · [Proof](problems/sendov-conjecture/proof.md) · [Audit](problems/sendov-conjecture/audit.md) · [PDF](problems/sendov-conjecture/proof.pdf) |
+| [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | **`Verified (Lean 4)`** | [Read](problems/sendov-conjecture/README.md) · [Proof](problems/sendov-conjecture/proof.md) · [Audit](problems/sendov-conjecture/audit.md) · [PDF](problems/sendov-conjecture/proof.pdf) · [**Lean**](proofs/sendov-conjecture/) |
 | [**Poincaré Conjecture**](problems/poincare-conjecture/README.md) | Low-Dimensional Topology | 1904 | **Proved** *(2003)* | `Statement & Lemmas` | [Read](problems/poincare-conjecture/README.md) · [Proof](problems/poincare-conjecture/proof.md) · [Audit](problems/poincare-conjecture/audit.md) · [PDF](problems/poincare-conjecture/proof.pdf) |
 
 ### Combinatorics & Discrete Geometry (3)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Cap Set Problem**](problems/cap-set-problem/README.md) | Additive Combinatorics | 1971 | **Proved** *(2016)* | **`Verified (Lean 4)`** | [Read](problems/cap-set-problem/README.md) · [Proof](problems/cap-set-problem/proof.md) · [Audit](problems/cap-set-problem/audit.md) · [PDF](problems/cap-set-problem/proof.pdf) |
+| [**Cap Set Problem**](problems/cap-set-problem/README.md) | Additive Combinatorics | 1971 | **Proved** *(2016)* | **`Verified (Lean 4)`** | [Read](problems/cap-set-problem/README.md) · [Proof](problems/cap-set-problem/proof.md) · [Audit](problems/cap-set-problem/audit.md) · [PDF](problems/cap-set-problem/proof.pdf) · [**Lean**](proofs/cap-set-problem/) |
 | [**Erdős Unit Distance Problem**](problems/erdos-unit-distance/README.md) | Discrete Geometry | 1946 | **Disproved** *(May 2026)* | `Statement & Lemmas` | [Read](problems/erdos-unit-distance/README.md) · [Proof](problems/erdos-unit-distance/proof.md) · [Audit](problems/erdos-unit-distance/audit.md) · [PDF](problems/erdos-unit-distance/proof.pdf) |
-| [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete & Convex Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | **`Verified (Lean 4)`** *(Discrete Conj. 3)* | [Read](problems/borsuk-conjecture/README.md) · [Proof](problems/borsuk-conjecture/proof.md) · [Audit](problems/borsuk-conjecture/audit.md) · [PDF](problems/borsuk-conjecture/proof.pdf) |
+| [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete & Convex Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | **`Verified (Lean 4)`** *(Discrete Conj. 3)* | [Read](problems/borsuk-conjecture/README.md) · [Proof](problems/borsuk-conjecture/proof.md) · [Audit](problems/borsuk-conjecture/audit.md) · [PDF](problems/borsuk-conjecture/proof.pdf) · [**Lean**](proofs/borsuk-conjecture/) |
 
 ### Theoretical Computer Science (4)
 
