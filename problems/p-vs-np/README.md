@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Open** *(Millennium Prize Problem)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.PvsNP`](../../FormalMathArchive/Problems/PvsNP.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 

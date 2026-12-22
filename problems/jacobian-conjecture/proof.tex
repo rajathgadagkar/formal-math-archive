@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+
+\title{Jacobian Conjecture: Proof Exposition}
+\author{Formal Math Archive (Maintained by Rajath Gadagkar)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{Wang's Quadratic Theorem (1980)}
+Suppose $F : \mathbb{C}^n \to \mathbb{C}^n$ has $\deg F \le 2$, $\det J(F) \in \mathbb{C}^\times$, and $F(a) = F(b)$ with $v = b - a \neq 0$. Then $g(t) = F(a + tv) - F(a) = t J(F)(a)v + t^2 q$ satisfies $g(1) = 0 \implies q = -J(F)(a)v$, whence $J(F)(a + \frac{1}{2}v)v = g'(1/2) = 0$, contradicting $\det J(F) \neq 0$. By Bia\l ynicki-Birula--Rosenlicht, $F$ is invertible.
+
+\section{Disproof for $n \ge 3$ (July 2026)}
+Explicit polynomial counterexamples in $\mathbb{C}^3$ constructed in July 2026 lift to all $n \ge 3$ via $(F(x_1, x_2, x_3), x_4, \dots, x_n)$. The planar case $n = 2$ remains open.
+
+\end{document}

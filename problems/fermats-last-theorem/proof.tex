@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+
+\title{Fermat's Last Theorem: Proof Exposition}
+\author{Formal Math Archive (Maintained by Rajath Gadagkar)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{Exponent Reduction and $n = 4$}
+Since every $n > 2$ is divisible by $4$ or an odd prime $p$, FLT reduces to $n = 4$ and odd primes $p$. For $n = 4$, suppose $x^4 + y^4 = z^2$ has a minimal-$z$ positive solution. Primitive Pythagorean parametrization yields $x^2 = u^2 - v^2$, $y^2 = 2uv$, $z = u^2 + v^2$, and a second parametrization of $x^2 + v^2 = u^2$ gives $v = 2rs$, $u = r^2 + s^2$, so $(y/2)^2 = urs$. Pairwise coprimality forces $r = a^2$, $s = b^2$, $u = c^2$, yielding $a^4 + b^4 = c^2$ with $c < z$, contradiction.
+
+\section{Odd Primes $p \ge 5$ (Frey--Ribet--Wiles--Taylor)}
+A primitive solution $a^p + b^p = c^p$ gives the semistable Frey curve $E : y^2 = x(x - a^p)(x + b^p)$. By Wiles--Taylor (1995), $E$ is modular; by Mazur (1978) and Ribet (1990), its mod-$p$ Galois representation lowers to level $2$, contradicting $\dim S_2(\Gamma_0(2)) = 0$.
+
+\end{document}

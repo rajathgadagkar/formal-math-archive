@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Rank part claimed Dec 2026; Refined formula open)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalization under initial review)* |
 | **Lean Module** | [`FormalMathArchive.Problems.BirchSwinnertonDyer`](../../FormalMathArchive/Problems/BirchSwinnertonDyer.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
@@ -20,7 +21,7 @@ E(\mathbb{Q}) \cong E(\mathbb{Q})_{\mathrm{tors}} \oplus \mathbb{Z}^{r_{\mathrm{
 
 where $r_{\mathrm{alg}} \ge 0$ is the **algebraic rank** of $E$.
 
-Associated to $E$ is its **Hasse–Weil $L$-function** $L(E, s) = \prod_p L_p(E, p^{-s})^{-1}$, which (by the Modularity Theorem) extends to an entire function on $\mathbb{C}$. Let $r_{\mathrm{an}} = \operatorname{ord}_{s=1} L(E, s)$ be its **analytic rank** (order of vanishing at $s = 1$).
+Associated to $E$ is its **Hasse–Weil $L$-function** $L(E, s) = \prod_p L_p(E, p^{-s})^{-1}$, which (by the Modularity Theorem) extends to an entire function on $\mathbb{C}$. Let $r_{\mathrm{an}} = \mathrm{ord}_{s=1} L(E, s)$ be its **analytic rank** (order of vanishing at $s = 1$).
 
 > **Birch and Swinnerton-Dyer Conjecture (Rank Part):**
 >

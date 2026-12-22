@@ -52,13 +52,13 @@ Let $\mathbb{F}$ be a field and $A$ a finite set. A function $T : A \times A \ti
 f(x)g(y, z), \qquad f(y)g(x, z), \qquad \text{or} \qquad f(z)g(x, y).
 ```
 
-The **slice rank** $\operatorname{sr}(T)$ is the minimum integer $r \ge 0$ such that $T$ is a sum of $r$ slice-rank-$1$ functions.
+The **slice rank** $\mathrm{sr}(T)$ is the minimum integer $r \ge 0$ such that $T$ is a sum of $r$ slice-rank-$1$ functions.
 
 ### Step 3: Diagonal Tensor Lemma
-> **Lemma 1:** Let $\delta : A^3 \to \mathbb{F}$ be the diagonal tensor $\delta(x, y, z) = 1$ if $x = y = z$, and $0$ otherwise. Then $\operatorname{sr}(\delta) = |A|$.
+> **Lemma 1:** Let $\delta : A^3 \to \mathbb{F}$ be the diagonal tensor $\delta(x, y, z) = 1$ if $x = y = z$, and $0$ otherwise. Then $\mathrm{sr}(\delta) = |A|$.
 
 **Proof:**
-The upper bound $\operatorname{sr}(\delta) \le |A|$ is immediate: $\delta(x, y, z) = \sum_{a \in A} \mathbf{1}_{x=a} \cdot \mathbf{1}_{y=z=a}$.
+The upper bound $\mathrm{sr}(\delta) \le |A|$ is immediate: $\delta(x, y, z) = \sum_{a \in A} \mathbf{1}_{x=a} \cdot \mathbf{1}_{y=z=a}$.
 
 For the lower bound, suppose $\delta$ is a sum of $r = r_1 + r_2 + r_3$ slices:
 
@@ -72,18 +72,18 @@ Consider the vector space $V = \mathbb{F}^A$ of all functions $v : A \to \mathbb
 \sum_{x \in A} v(x) f_i(x) = 0 \quad \text{for all } i = 1, \dots, r_1.
 ```
 
-Then $\dim W \ge |A| - r_1$. Any subspace $W \subseteq \mathbb{F}^A$ of dimension $d = \dim W$ contains a vector $v \in W$ with $|\operatorname{supp}(v)| \ge d$ (by Gaussian elimination / row-echelon form on a $d \times |A|$ basis matrix, taking a linear combination of the $d$ pivot rows that is nonzero on all $d$ pivot coordinates).
+Then $\dim W \ge |A| - r_1$. Any subspace $W \subseteq \mathbb{F}^A$ of dimension $d = \dim W$ contains a vector $v \in W$ with $|\mathrm{supp}(v)| \ge d$ (by Gaussian elimination / row-echelon form on a $d \times |A|$ basis matrix, taking a linear combination of the $d$ pivot rows that is nonzero on all $d$ pivot coordinates).
 
-Choose such a $v \in W$ with $|\operatorname{supp}(v)| \ge |A| - r_1$, and contract the first coordinate of $\delta$ against $v$ to form the $|A| \times |A|$ matrix $M$:
+Choose such a $v \in W$ with $|\mathrm{supp}(v)| \ge |A| - r_1$, and contract the first coordinate of $\delta$ against $v$ to form the $|A| \times |A|$ matrix $M$:
 
 ```math
 M(y, z) := \sum_{x \in A} v(x) \delta(x, y, z) = \begin{cases} v(y) & \text{if } y = z, \\ 0 & \text{if } y \neq z. \end{cases}
 ```
 
-On the one hand, $M$ is a diagonal matrix with $|\operatorname{supp}(v)|$ nonzero diagonal entries, so:
+On the one hand, $M$ is a diagonal matrix with $|\mathrm{supp}(v)|$ nonzero diagonal entries, so:
 
 ```math
-\operatorname{rank}(M) = |\operatorname{supp}(v)| \ge |A| - r_1.
+\mathrm{rank}(M) = |\mathrm{supp}(v)| \ge |A| - r_1.
 ```
 
 On the other hand, substituting the slice decomposition into $M(y, z)$ eliminates the entire first sum (since $v \in W$):
@@ -92,10 +92,10 @@ On the other hand, substituting the slice decomposition into $M(y, z)$ eliminate
 M(y, z) = \sum_{j=1}^{r_2} h_j(y) \underbrace{\left(\sum_{x \in A} v(x) p_j(x, z)\right)}_{\tilde{p}_j(z)} + \sum_{k=1}^{r_3} q_k(z) \underbrace{\left(\sum_{x \in A} v(x) s_k(x, y)\right)}_{\tilde{s}_k(y)}.
 ```
 
-Each term is a rank-$1$ matrix, so $\operatorname{rank}(M) \le r_2 + r_3$. Combining the two inequalities:
+Each term is a rank-$1$ matrix, so $\mathrm{rank}(M) \le r_2 + r_3$. Combining the two inequalities:
 
 ```math
-|A| - r_1 \le \operatorname{rank}(M) \le r_2 + r_3 \implies |A| \le r_1 + r_2 + r_3 = r. \quad \blacksquare
+|A| - r_1 \le \mathrm{rank}(M) \le r_2 + r_3 \implies |A| \le r_1 + r_2 + r_3 = r. \quad \blacksquare
 ```
 
 ### Step 4: Polynomial Representation & Degree Partition
@@ -128,7 +128,7 @@ P(x, y, z) = \sum_{\substack{\alpha \in \{0,1,2\}^n \\ |\alpha| \le 2n/3}} x^\al
 Each summand has slice rank at most $1$. Letting $M_n = \bigl|\{\alpha \in \{0, 1, 2\}^n : |\alpha| \le 2n/3\}\bigr|$, we obtain:
 
 ```math
-|A| = \operatorname{sr}(\delta) = \operatorname{sr}(P|_{A^3}) \le 3 M_n.
+|A| = \mathrm{sr}(\delta) = \mathrm{sr}(P|_{A^3}) \le 3 M_n.
 ```
 
 ### Step 5: Exact Generating-Function / Chernoff Bound

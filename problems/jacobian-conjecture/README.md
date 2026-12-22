@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Partially Resolved** *(Disproved for $n \ge 3$ in July 2026; Planar $n = 2$ Open)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.JacobianConjecture`](../../FormalMathArchive/Problems/JacobianConjecture.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
@@ -33,8 +34,8 @@ Let $k$ be a field of characteristic $0$ (typically $k = \mathbb{C}$), and let $
 ### Theorem 1: Easy Direction (Chain Rule)
 If $F$ has a polynomial inverse $G$ ($G \circ F = \mathrm{id}$), then by the chain rule $J(G)(F(x)) \cdot J(F)(x) = I_n$, hence $\det J(G)(F(x)) \cdot \det J(F)(x) = 1$ in $k[x_1, \dots, x_n]$. Since the only units of a polynomial ring over a field are nonzero constants, $\det J(F) \in k^\times$. $\blacksquare$
 
-### Theorem 2: Complete Proof of the $n = 1$ Case ($\operatorname{char} k = 0$)
-Let $f(x) = \sum_{i=0}^d c_i x^i \in k[x]$ satisfy $f'(x) = c \in k^\times$. Then $f'(x) = \sum_{i=1}^d i c_i x^{i-1} = c$, so $i c_i = 0$ for every $i \ge 2$. Since $\operatorname{char} k = 0$, $i \neq 0$ in $k$, forcing $c_i = 0$ for all $i \ge 2$ and $c_1 = c \neq 0$. Thus $f(x) = c_1 x + c_0$, which has the explicit polynomial inverse $g(y) = c_1^{-1}(y - c_0)$. $\blacksquare$
+### Theorem 2: Complete Proof of the $n = 1$ Case ($\mathrm{char} k = 0$)
+Let $f(x) = \sum_{i=0}^d c_i x^i \in k[x]$ satisfy $f'(x) = c \in k^\times$. Then $f'(x) = \sum_{i=1}^d i c_i x^{i-1} = c$, so $i c_i = 0$ for every $i \ge 2$. Since $\mathrm{char} k = 0$, $i \neq 0$ in $k$, forcing $c_i = 0$ for all $i \ge 2$ and $c_1 = c \neq 0$. Thus $f(x) = c_1 x + c_0$, which has the explicit polynomial inverse $g(y) = c_1^{-1}(y - c_0)$. $\blacksquare$
 
 ### Theorem 3: Complete Proof of Wang's Quadratic Theorem (1980)
 > **Theorem (Wang, 1980):** Over $\mathbb{C}$, every polynomial map $F : \mathbb{C}^n \to \mathbb{C}^n$ of degree $\le 2$ with $\det J(F) \in \mathbb{C}^\times$ is invertible (with a polynomial inverse).
@@ -81,7 +82,7 @@ Given any non-bijective polynomial map $F : \mathbb{C}^3 \to \mathbb{C}^3$ with 
 \widetilde{F}(x_1, x_2, x_3, x_4, \dots, x_n) = \bigl(F(x_1, x_2, x_3), x_4, \dots, x_n\bigr)
 ```
 
-has block-diagonal Jacobian $\operatorname{diag}(J(F), I_{n-3})$, so $\det J(\widetilde{F}) = \det J(F) = 1$, while $\widetilde{F}$ fails to be bijective (verified formally in `dimension_lifting_counterexample`). Hence $\mathrm{JC}_n$ is false for all $n \ge 3$. $\blacksquare$
+has block-diagonal Jacobian $\mathrm{diag}(J(F), I_{n-3})$, so $\det J(\widetilde{F}) = \det J(F) = 1$, while $\widetilde{F}$ fails to be bijective (verified formally in `dimension_lifting_counterexample`). Hence $\mathrm{JC}_n$ is false for all $n \ge 3$. $\blacksquare$
 
 ---
 

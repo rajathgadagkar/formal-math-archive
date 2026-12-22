@@ -47,50 +47,50 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Riemann Hypothesis**](problems/riemann-hypothesis/README.md) | Analytic Number Theory | 1859 | **Proved** *(Nov 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/riemann-hypothesis/README.md) |
-| [**Quasi-Riemann Hypothesis**](problems/quasi-riemann-hypothesis/README.md) | Analytic Number Theory | 1914 | **Proved** *(Superseded by RH)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/quasi-riemann-hypothesis/README.md) |
-| [**Fermat's Last Theorem**](problems/fermats-last-theorem/README.md) | Algebraic Number Theory | 1637 | **Proved** *(1995; Lean 4 Sep 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/fermats-last-theorem/README.md) |
-| [**Birch & Swinnerton-Dyer Conjecture**](problems/birch-swinnerton-dyer/README.md) | Arithmetic Geometry | 1965 | **Claimed (Under Review)** *(Rank part, Dec 2026)* | `Statement & Lemmas` | [Read](problems/birch-swinnerton-dyer/README.md) |
-| [**abc Conjecture**](problems/abc-conjecture/README.md) | Diophantine Number Theory | 1985 | **Claimed (Under Review)** *(Dec 2026)* | `Statement & Lemmas` | [Read](problems/abc-conjecture/README.md) |
-| [**Collatz Conjecture**](problems/collatz-conjecture/README.md) | Discrete Dynamical Systems | 1937 | **Open** | `Statement & Lemmas` | [Read](problems/collatz-conjecture/README.md) |
+| [**Riemann Hypothesis**](problems/riemann-hypothesis/README.md) | Analytic Number Theory | 1859 | **Proved** *(Nov 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/riemann-hypothesis/README.md) · [Proof](problems/riemann-hypothesis/proof.md) · [Audit](problems/riemann-hypothesis/audit.md) |
+| [**Quasi-Riemann Hypothesis**](problems/quasi-riemann-hypothesis/README.md) | Analytic Number Theory | 1914 | **Proved** *(Superseded by RH)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/quasi-riemann-hypothesis/README.md) · [Proof](problems/quasi-riemann-hypothesis/proof.md) · [Audit](problems/quasi-riemann-hypothesis/audit.md) |
+| [**Fermat's Last Theorem**](problems/fermats-last-theorem/README.md) | Algebraic Number Theory | 1637 | **Proved** *(1995; Lean 4 Sep 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/fermats-last-theorem/README.md) · [Proof](problems/fermats-last-theorem/proof.md) · [Audit](problems/fermats-last-theorem/audit.md) |
+| [**Birch & Swinnerton-Dyer Conjecture**](problems/birch-swinnerton-dyer/README.md) | Arithmetic Geometry | 1965 | **Claimed (Under Review)** *(Rank part, Dec 2026)* | `Statement & Lemmas` | [Read](problems/birch-swinnerton-dyer/README.md) · [Proof](problems/birch-swinnerton-dyer/proof.md) · [Audit](problems/birch-swinnerton-dyer/audit.md) |
+| [**abc Conjecture**](problems/abc-conjecture/README.md) | Diophantine Number Theory | 1985 | **Claimed (Under Review)** *(Dec 2026)* | `Statement & Lemmas` | [Read](problems/abc-conjecture/README.md) · [Proof](problems/abc-conjecture/proof.md) · [Audit](problems/abc-conjecture/audit.md) |
+| [**Collatz Conjecture**](problems/collatz-conjecture/README.md) | Discrete Dynamical Systems | 1937 | **Open** | `Statement & Lemmas` | [Read](problems/collatz-conjecture/README.md) · [Proof](problems/collatz-conjecture/proof.md) · [Audit](problems/collatz-conjecture/audit.md) |
 
 ### Algebra & Algebraic Geometry (2)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Jacobian Conjecture**](problems/jacobian-conjecture/README.md) | Algebraic Geometry | 1939 | **Partially Resolved** *(Disproved $n \ge 3$, Jul 2026; $n=2$ Open)* | `Statement & Lemmas` | [Read](problems/jacobian-conjecture/README.md) |
-| [**Köthe Conjecture**](problems/kothe-conjecture/README.md) | Noncommutative Ring Theory | 1930 | **Open** | `Statement & Lemmas` | [Read](problems/kothe-conjecture/README.md) |
+| [**Jacobian Conjecture**](problems/jacobian-conjecture/README.md) | Algebraic Geometry | 1939 | **Partially Resolved** *(Disproved $n \ge 3$, Jul 2026; $n=2$ Open)* | `Statement & Lemmas` | [Read](problems/jacobian-conjecture/README.md) · [Proof](problems/jacobian-conjecture/proof.md) · [Audit](problems/jacobian-conjecture/audit.md) |
+| [**Köthe Conjecture**](problems/kothe-conjecture/README.md) | Noncommutative Ring Theory | 1930 | **Open** | `Statement & Lemmas` | [Read](problems/kothe-conjecture/README.md) · [Proof](problems/kothe-conjecture/proof.md) · [Audit](problems/kothe-conjecture/audit.md) |
 
 ### Analysis & Topology (2)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
 | [**Sendov's Conjecture**](problems/sendov-conjecture/README.md) | Complex Analysis | 1958 | **Proved** *(Aug 2026)* | **`Verified (Lean 4)`** | [Read](problems/sendov-conjecture/README.md) · [Proof](problems/sendov-conjecture/proof.md) · [Audit](problems/sendov-conjecture/audit.md) |
-| [**Poincaré Conjecture**](problems/poincare-conjecture/README.md) | Low-Dimensional Topology | 1904 | **Proved** *(2003)* | `Statement & Lemmas` | [Read](problems/poincare-conjecture/README.md) |
+| [**Poincaré Conjecture**](problems/poincare-conjecture/README.md) | Low-Dimensional Topology | 1904 | **Proved** *(2003)* | `Statement & Lemmas` | [Read](problems/poincare-conjecture/README.md) · [Proof](problems/poincare-conjecture/proof.md) · [Audit](problems/poincare-conjecture/audit.md) |
 
 ### Combinatorics & Discrete Geometry (3)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
 | [**Cap Set Problem**](problems/cap-set-problem/README.md) | Additive Combinatorics | 1971 | **Proved** *(2016)* | **`Verified (Lean 4)`** | [Read](problems/cap-set-problem/README.md) · [Proof](problems/cap-set-problem/proof.md) · [Audit](problems/cap-set-problem/audit.md) |
-| [**Erdős Unit Distance Problem**](problems/erdos-unit-distance/README.md) | Discrete Geometry | 1946 | **Disproved** *(May 2026)* | `Statement & Lemmas` | [Read](problems/erdos-unit-distance/README.md) |
+| [**Erdős Unit Distance Problem**](problems/erdos-unit-distance/README.md) | Discrete Geometry | 1946 | **Disproved** *(May 2026)* | `Statement & Lemmas` | [Read](problems/erdos-unit-distance/README.md) · [Proof](problems/erdos-unit-distance/proof.md) · [Audit](problems/erdos-unit-distance/audit.md) |
 | [**Borsuk's Conjecture**](problems/borsuk-conjecture/README.md) | Discrete & Convex Geometry | 1933 | **Disproved** *($d \ge 64$; Discrete Conj. 3 in 2026; $d=4$ Open)* | **`Verified (Lean 4)`** *(Discrete Conj. 3)* | [Read](problems/borsuk-conjecture/README.md) · [Proof](problems/borsuk-conjecture/proof.md) · [Audit](problems/borsuk-conjecture/audit.md) |
 
 ### Theoretical Computer Science (4)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**P vs NP**](problems/p-vs-np/README.md) | Computational Complexity | 1971 | **Open** | `Statement & Lemmas` | [Read](problems/p-vs-np/README.md) |
-| [**Exponential Time Hypothesis (ETH)**](problems/exponential-time-hypothesis/README.md) | Fine-Grained Complexity | 1999 | **Claimed (Under Review)** *(Refutation, Oct 2026)* | `Statement & Lemmas` | [Read](problems/exponential-time-hypothesis/README.md) |
-| [**VP vs VNP**](problems/vp-vs-vnp/README.md) | Algebraic Complexity | 1979 | **Claimed (Under Review)** *($\text{VP} \neq \text{VNP}$, Nov 2026)* | `Statement & Lemmas` | [Read](problems/vp-vs-vnp/README.md) |
-| [**Matrix Multiplication Exponent ($\omega$)**](problems/matrix-multiplication/README.md) | Algebraic Complexity | 1969 | **Claimed (Under Review)** *($\omega = 9/4$, Late 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/matrix-multiplication/README.md) |
+| [**P vs NP**](problems/p-vs-np/README.md) | Computational Complexity | 1971 | **Open** | `Statement & Lemmas` | [Read](problems/p-vs-np/README.md) · [Proof](problems/p-vs-np/proof.md) · [Audit](problems/p-vs-np/audit.md) |
+| [**Exponential Time Hypothesis (ETH)**](problems/exponential-time-hypothesis/README.md) | Fine-Grained Complexity | 1999 | **Claimed (Under Review)** *(Refutation, Oct 2026)* | `Statement & Lemmas` | [Read](problems/exponential-time-hypothesis/README.md) · [Proof](problems/exponential-time-hypothesis/proof.md) · [Audit](problems/exponential-time-hypothesis/audit.md) |
+| [**VP vs VNP**](problems/vp-vs-vnp/README.md) | Algebraic Complexity | 1979 | **Claimed (Under Review)** *($\text{VP} \neq \text{VNP}$, Nov 2026)* | `Statement & Lemmas` | [Read](problems/vp-vs-vnp/README.md) · [Proof](problems/vp-vs-vnp/proof.md) · [Audit](problems/vp-vs-vnp/audit.md) |
+| [**Matrix Multiplication Exponent ($\omega$)**](problems/matrix-multiplication/README.md) | Algebraic Complexity | 1969 | **Claimed (Under Review)** *($\omega = 9/4$, Late 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/matrix-multiplication/README.md) · [Proof](problems/matrix-multiplication/proof.md) · [Audit](problems/matrix-multiplication/audit.md) |
 
 ### Mathematical Physics (2)
 
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
-| [**Navier–Stokes Existence & Smoothness**](problems/navier-stokes/README.md) | Partial Differential Equations | 2000 | **Claimed (Under Review)** *(Forced blow-up, Sep 2026)* | `Statement & Lemmas` | [Read](problems/navier-stokes/README.md) |
-| [**Yang–Mills Existence & Mass Gap**](problems/yang-mills-mass-gap/README.md) | Quantum Field Theory | 2000 | **Open** | `Statement & Lemmas` | [Read](problems/yang-mills-mass-gap/README.md) |
+| [**Navier–Stokes Existence & Smoothness**](problems/navier-stokes/README.md) | Partial Differential Equations | 2000 | **Claimed (Under Review)** *(Forced blow-up, Sep 2026)* | `Statement & Lemmas` | [Read](problems/navier-stokes/README.md) · [Proof](problems/navier-stokes/proof.md) · [Audit](problems/navier-stokes/audit.md) |
+| [**Yang–Mills Existence & Mass Gap**](problems/yang-mills-mass-gap/README.md) | Quantum Field Theory | 2000 | **Open** | `Statement & Lemmas` | [Read](problems/yang-mills-mass-gap/README.md) · [Proof](problems/yang-mills-mass-gap/proof.md) · [Audit](problems/yang-mills-mass-gap/audit.md) |
 
 ---
 

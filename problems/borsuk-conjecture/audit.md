@@ -33,4 +33,4 @@ Build completed successfully (8483 jobs).
 
 ## Audit Notes
 - All 8 project modules (`Smoke`, `Defs`, `Unimodular`, `SegmentGcd`, `WitnessA`, `HullSeven`, `Main`, `Borsuk`) compiled cleanly with zero errors and zero `sorry` placeholders.
-- Verifies the explicit 4-point counterexample $S_A = \{(0,0), (1,0), (0,1), (3,5)\}$ with $|\operatorname{conv}(S_A) \cap \mathbb{Z}^2| = 7$ and $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$.
+- Verifies the explicit 4-point counterexample $S_A = \{(0,0), (1,0), (0,1), (3,5)\}$ with $|\mathrm{conv}(S_A) \cap \mathbb{Z}^2| = 7$ and $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$.

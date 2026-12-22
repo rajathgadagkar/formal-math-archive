@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Proved** *(November 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External multi-kernel Lean 4 proof verified Nov 2026)* |
 | **Lean Module** | [`FormalMathArchive.Problems.RiemannHypothesis`](../../FormalMathArchive/Problems/RiemannHypothesis.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
@@ -53,10 +54,10 @@ The **trivial zeros** of $\zeta(s)$ occur at the negative even integers $s = -2,
 The location of the zeros of $\zeta(s)$ governs the exact error term in the distribution of prime numbers. Specifically, RH is equivalent to the sharpest possible error bound in the Prime Number Theorem:
 
 ```math
-\pi(x) = \operatorname{Li}(x) + O\!\left(\sqrt{x}\log x\right),
+\pi(x) = \mathrm{Li}(x) + O\!\left(\sqrt{x}\log x\right),
 ```
 
-where $\operatorname{Li}(x) = \int_2^x \frac{dt}{\ln t}$. Beyond prime counting, RH and Dirichlet GRH unlock unconditional bounds across analytic number theory, primality testing (deterministic polynomial-time Miller's test), class group bounds, and spectral geometry.
+where $\mathrm{Li}(x) = \int_2^x \frac{dt}{\ln t}$. Beyond prime counting, RH and Dirichlet GRH unlock unconditional bounds across analytic number theory, primality testing (deterministic polynomial-time Miller's test), class group bounds, and spectral geometry.
 
 ---
 

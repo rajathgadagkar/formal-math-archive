@@ -13,7 +13,7 @@
 
 ## 1. Statement of the Problem
 
-Let $X \subset \mathbb{R}^d$ be a bounded set of diameter $\operatorname{diam}(X) = \sup_{x, y \in X} \|x - y\|_2 > 0$. Let $f(d)$ be the smallest integer $m$ such that every bounded set $X \subset \mathbb{R}^d$ can be partitioned into $m$ subsets each of strictly smaller diameter than $X$.
+Let $X \subset \mathbb{R}^d$ be a bounded set of diameter $\mathrm{diam}(X) = \sup_{x, y \in X} \|x - y\|_2 > 0$. Let $f(d)$ be the smallest integer $m$ such that every bounded set $X \subset \mathbb{R}^d$ can be partitioned into $m$ subsets each of strictly smaller diameter than $X$.
 
 > **Borsuk's Conjecture (1933):** Is $f(d) = d + 1$ for every dimension $d \ge 1$?
 
@@ -71,10 +71,10 @@ Therefore, the squared Euclidean distance is:
 \|v_A - v_B\|_2^2 = 2m^2 - 2\langle v_A, v_B \rangle = 2m^2 - 32(|A \cap B| - p)^2.
 ```
 
-This distance is **maximized** (attaining $\operatorname{diam}(X) = \sqrt{2}\,m$) **if and only if** $|A \cap B| = p$!
+This distance is **maximized** (attaining $\mathrm{diam}(X) = \sqrt{2}\,m$) **if and only if** $|A \cap B| = p$!
 
 ### Step 4: Exponential Lower Bound on Partition Size
-Suppose $X$ is partitioned into $k$ pieces $X_1, \dots, X_k$, each of diameter strictly less than $\operatorname{diam}(X)$. Then no piece $X_r$ can contain two points $v_A, v_B$ with $|A \cap B| = p$. By the Frankl–Wilson Theorem (Step 1), each piece has size at most:
+Suppose $X$ is partitioned into $k$ pieces $X_1, \dots, X_k$, each of diameter strictly less than $\mathrm{diam}(X)$. Then no piece $X_r$ can contain two points $v_A, v_B$ with $|A \cap B| = p$. By the Frankl–Wilson Theorem (Step 1), each piece has size at most:
 
 ```math
 |X_r| \le \sum_{i=0}^{p-1} \binom{4p}{i}.
@@ -98,7 +98,7 @@ Since $d = \binom{4p}{2} < 8p^2$ (so $p > \sqrt{d / 8}$), we get $f(d) > (1.2)^{
 
 ## 4. Complete Human-Readable Proof #2: Disproof of Discrete Borsuk Conjecture 3 (2026)
 
-Conjecture 3 of Brose et al. (2025) asserted that for a bounded lattice set $S \subset \mathbb{Z}^d$, the discrete Borsuk number $\beta_{\mathbb{Z}}(S)$ equals $2^d$ **if and only if** $\operatorname{conv}(S)$ is unimodularly equivalent to a lattice $d$-cube $[0, m]^d$.
+Conjecture 3 of Brose et al. (2025) asserted that for a bounded lattice set $S \subset \mathbb{Z}^d$, the discrete Borsuk number $\beta_{\mathbb{Z}}(S)$ equals $2^d$ **if and only if** $\mathrm{conv}(S)$ is unimodularly equivalent to a lattice $d$-cube $[0, m]^d$.
 
 **Counterexample in $d = 2$:** Take the 4-point set
 
@@ -107,7 +107,7 @@ S_A = \bigl\{ p_0 = (0, 0), \; p_1 = (1, 0), \; p_2 = (0, 1), \; p_3 = (3, 5) \b
 ```
 
 1. **Discrete Borsuk number $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$:** Every pair among $\{p_0, p_1, p_2, p_3\}$ cannot be grouped so as to strictly reduce the lattice-diameter bound without isolating all 4 points, forcing $\beta_{\mathbb{Z}}(S_A) = 4 = 2^2$.
-2. **Not unimodularly equivalent to any lattice square $[0, m]^2$:** A unimodular transformation $x \mapsto Ux + t$ ($U \in \mathrm{GL}_2(\mathbb{Z})$) preserves the number of integer lattice points $|\operatorname{conv}(S) \cap \mathbb{Z}^2|$. Any lattice square $[0, m]^2$ contains $(m + 1)^2 \in \{1, 4, 9, 16, \dots\}$ integer points. By Pick's Theorem (or direct enumeration), the convex hull $\operatorname{conv}(S_A)$ is the quadrilateral with vertices $(0,0), (1,0), (3,5), (0,1)$, which has area $A = \frac{1}{2}(1 \cdot 5 + 1 \cdot 3) = 4$ and $B = 4$ boundary lattice points, hence $I = A - B/2 + 1 = 3$ interior lattice points ($(1,1), (1,2), (2,3)$), for a total of $I + B = 7$ lattice points. Since $7$ is not a perfect square $(m + 1)^2$, $\operatorname{conv}(S_A)$ is not unimodularly equivalent to any square $[0, m]^2$. $\blacksquare$
+2. **Not unimodularly equivalent to any lattice square $[0, m]^2$:** A unimodular transformation $x \mapsto Ux + t$ ($U \in \mathrm{GL}_2(\mathbb{Z})$) preserves the number of integer lattice points $|\mathrm{conv}(S) \cap \mathbb{Z}^2|$. Any lattice square $[0, m]^2$ contains $(m + 1)^2 \in \{1, 4, 9, 16, \dots\}$ integer points. By Pick's Theorem (or direct enumeration), the convex hull $\mathrm{conv}(S_A)$ is the quadrilateral with vertices $(0,0), (1,0), (3,5), (0,1)$, which has area $A = \frac{1}{2}(1 \cdot 5 + 1 \cdot 3) = 4$ and $B = 4$ boundary lattice points, hence $I = A - B/2 + 1 = 3$ interior lattice points ($(1,1), (1,2), (2,3)$), for a total of $I + B = 7$ lattice points. Since $7$ is not a perfect square $(m + 1)^2$, $\mathrm{conv}(S_A)$ is not unimodularly equivalent to any square $[0, m]^2$. $\blacksquare$
 
 ---
 

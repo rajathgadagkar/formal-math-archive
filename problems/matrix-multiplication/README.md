@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Claimed (Under Review)** *($\omega = 9/4$ for division-free arithmetic circuits, Late 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 proof checked by independent kernels)* |
 | **Lean Module** | [`FormalMathArchive.Problems.MatrixMultiplication`](../../FormalMathArchive/Problems/MatrixMultiplication.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 

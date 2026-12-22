@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Open** |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.KotheConjecture`](../../FormalMathArchive/Problems/KotheConjecture.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 

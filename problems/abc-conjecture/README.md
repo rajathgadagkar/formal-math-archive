@@ -7,22 +7,23 @@
 | **Mathematical Status** | **Claimed (Under Review)** *(Dec 2026 explicit-bound preprint & partial Lean 4 formalization)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` |
 | **Lean Module** | [`FormalMathArchive.Problems.ABCConjecture`](../../FormalMathArchive/Problems/ABCConjecture.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
 ## 1. Statement of the Problem
 
-For a positive integer $n$, let its **radical** $\operatorname{rad}(n)$ be the product of its distinct prime factors (e.g., $\operatorname{rad}(12) = 2 \cdot 3 = 6$).
+For a positive integer $n$, let its **radical** $\mathrm{rad}(n)$ be the product of its distinct prime factors (e.g., $\mathrm{rad}(12) = 2 \cdot 3 = 6$).
 
 An **$abc$-triple** is a triple of coprime positive integers $(a, b, c)$ satisfying $a + b = c$.
 
 > **$abc$ Conjecture (Masser–Oesterlé, 1985):** For every $\varepsilon > 0$, there exists a constant $K_\varepsilon > 0$ such that for all coprime positive integers $a + b = c$,
 >
 > ```math
-> c < K_\varepsilon \cdot \operatorname{rad}(abc)^{1 + \varepsilon}.
+> c < K_\varepsilon \cdot \mathrm{rad}(abc)^{1 + \varepsilon}.
 > ```
 
-Equivalently, for every $\varepsilon > 0$, only finitely many coprime triples $a + b = c$ satisfy $c > \operatorname{rad}(abc)^{1 + \varepsilon}$.
+Equivalently, for every $\varepsilon > 0$, only finitely many coprime triples $a + b = c$ satisfy $c > \mathrm{rad}(abc)^{1 + \varepsilon}$.
 
 ---
 
@@ -37,7 +38,7 @@ Equivalently, for every $\varepsilon > 0$, only finitely many coprime triples $a
 
 ## 3. Concrete High-Quality Triples & Why $\varepsilon > 0$ Is Necessary
 
-You cannot set $\varepsilon = 0$ with $K_0 = 1$: for example, the famous **Reyssat triple** $(a, b, c) = (2, 3^{10} \cdot 109, 23^5) = (2, 6436341, 6436343)$ has $\operatorname{rad}(abc) = 2 \cdot 3 \cdot 109 \cdot 23 = 15042 \ll c$, giving quality $q = \frac{\log c}{\log \operatorname{rad}(abc)} \approx 1.6299$. Even the tiny triple $(1, 8, 9)$ has $\operatorname{rad}(1 \cdot 8 \cdot 9) = 6 < 9$.
+You cannot set $\varepsilon = 0$ with $K_0 = 1$: for example, the famous **Reyssat triple** $(a, b, c) = (2, 3^{10} \cdot 109, 23^5) = (2, 6436341, 6436343)$ has $\mathrm{rad}(abc) = 2 \cdot 3 \cdot 109 \cdot 23 = 15042 \ll c$, giving quality $q = \frac{\log c}{\log \mathrm{rad}(abc)} \approx 1.6299$. Even the tiny triple $(1, 8, 9)$ has $\mathrm{rad}(1 \cdot 8 \cdot 9) = 6 < 9$.
 
 ---
 
@@ -47,6 +48,6 @@ See [`FormalMathArchive/Problems/ABCConjecture.lean`](../../FormalMathArchive/Pr
 
 Currently verified in CI (no unproven placeholders):
 - `IsABCTriple`: Formal definition of coprime positive triples $a + b = c$.
-- `triple_1_8_9`: Verified witness that $(1, 8, 9)$ is a valid $abc$-triple where $c = 9 > 6 = \operatorname{rad}(1 \cdot 8 \cdot 9)$, proving $K = 1, \varepsilon = 0$ fails.
-- `triple_5_27_32`: Verified witness that $(5, 27, 32)$ is a valid $abc$-triple with $\operatorname{rad}(5 \cdot 27 \cdot 32) = 30 < 32$.
+- `triple_1_8_9`: Verified witness that $(1, 8, 9)$ is a valid $abc$-triple where $c = 9 > 6 = \mathrm{rad}(1 \cdot 8 \cdot 9)$, proving $K = 1, \varepsilon = 0$ fails.
+- `triple_5_27_32`: Verified witness that $(5, 27, 32)$ is a valid $abc$-triple with $\mathrm{rad}(5 \cdot 27 \cdot 32) = 30 < 32$.
 - `abc_implies_asymptotic_flt_idea`: Structural lemma relating $c$ to $a^n + b^n$.

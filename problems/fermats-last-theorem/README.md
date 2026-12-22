@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Proved** *(Wiles & Taylor, 1995; Full Lean 4 verification, September 2026)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External full Lean 4 proof verified Sep 2026)* |
 | **Lean Module** | [`FormalMathArchive.Problems.FermatsLastTheorem`](../../FormalMathArchive/Problems/FermatsLastTheorem.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
@@ -83,7 +84,7 @@ Suppose $a^p + b^p = c^p$ has a primitive non-trivial solution for an odd prime 
    E : y^2 = x(x - a^p)(x + b^p).
    ```
 
-   Its discriminant is $\Delta_E = 16(abc)^{2p}$, and a local Tate-algorithm calculation shows $E$ is **semistable** (only multiplicative reduction at primes dividing $abc$, and good reduction elsewhere) with conductor $N_E = \operatorname{rad}(abc)$ (adjusted by a bounded power of $2$).
+   Its discriminant is $\Delta_E = 16(abc)^{2p}$, and a local Tate-algorithm calculation shows $E$ is **semistable** (only multiplicative reduction at primes dividing $abc$, and good reduction elsewhere) with conductor $N_E = \mathrm{rad}(abc)$ (adjusted by a bounded power of $2$).
 2. **Properties of the Mod-$p$ Galois Representation:** Let $\bar{\rho}_{E, p} : G_{\mathbb{Q}} \to \mathrm{GL}_2(\mathbb{F}_p)$ be the Galois action on the $p$-torsion $E[p]$.
    - By **Mazur's Theorem** on rational isogenies (1978), $\bar{\rho}_{E, p}$ is **irreducible** for $p \ge 5$.
    - Because $\Delta_E = 16(abc)^{2p}$ is a $p$-th power up to $16$, $\bar{\rho}_{E, p}$ is **unramified** at every odd prime $\ell \neq p$ and finite flat at $p$.

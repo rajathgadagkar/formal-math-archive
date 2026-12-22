@@ -1,0 +1,18 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1in]{geometry}
+
+\title{Matrix Multiplication Exponent (ω): Proof Exposition}
+\author{Formal Math Archive (Maintained by Rajath Gadagkar)}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\section{Strassen's 1969 Algorithm ($\omega \le \log_2 7$)}
+Using $7$ recursive block multiplications $M_1, \dots, M_7$ and $18$ additions/subtractions, Strassen's identity (machine-checked in \texttt{FormalMathArchive.Problems.MatrixMultiplication}) gives the recurrence $T(n) = 7T(n/2) + O(n^2)$, solving to $O(n^{\log_2 7})$.
+
+\section{Late 2026 Claim ($\omega = 9/4$)}
+A matching lower bound proving $\omega = 9/4$ for division-free arithmetic circuits over arbitrary fields was released with Lean 4 kernel verification in late 2026 and is under community review.
+
+\end{document}

@@ -7,6 +7,7 @@
 | **Mathematical Status** | **Proved** *(Superseded by the full November 2026 proof of RH)* |
 | **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations available)* |
 | **Lean Module** | [`FormalMathArchive.Problems.QuasiRiemannHypothesis`](../../FormalMathArchive/Problems/QuasiRiemannHypothesis.lean) |
+| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) |
 
 ---
 
@@ -34,7 +35,7 @@ By the functional equation $\xi(s) = \xi(1 - s)$, $\mathrm{QRH}(\theta)$ is equi
 Even a single quasi-Riemann bound $\theta < 1$ immediately implies a **power-saving error term** in the Prime Number Theorem:
 
 ```math
-\pi(x) = \operatorname{Li}(x) + O\!\left(x^{\theta} \log x\right),
+\pi(x) = \mathrm{Li}(x) + O\!\left(x^{\theta} \log x\right),
 ```
 
 upgrading the classical sub-exponential error term $O(x \exp(-c (\log x)^{3/5} (\log\log x)^{-1/5}))$ to a true polynomial saving $O(x^{1 - \delta})$.
