@@ -1,0 +1,16 @@
+name = "formal-math-archive"
+version = "0.1.0"
+defaultTargets = ["FormalMathArchive"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+version = "v4.36.0"
+
+[[lean_lib]]
+name = "FormalMathArchive"

@@ -1,0 +1,14 @@
+{
+  "id": "p-vs-np",
+  "title": "P vs NP",
+  "field": "Theoretical Computer Science",
+  "year_posed": 1971,
+  "proposer": "Stephen Cook & Leonid Levin",
+  "math_status": "Open",
+  "resolution_date": null,
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.PvsNP",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

@@ -1,0 +1,14 @@
+{
+  "id": "jacobian-conjecture",
+  "title": "Jacobian Conjecture",
+  "field": "Algebraic Geometry",
+  "year_posed": 1939,
+  "proposer": "Ott-Heinrich Keller",
+  "math_status": "Partially Resolved",
+  "resolution_date": "2026-07-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": false,
+  "lean_module": "FormalMathArchive.Problems.JacobianConjecture",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

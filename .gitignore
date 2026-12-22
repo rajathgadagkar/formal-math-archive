@@ -1,0 +1,27 @@
+# Lean / Lake build artifacts
+.lake/
+build/
+*.olean
+*.ilean
+*.trace
+*.log
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large external assets (store in Google Drive archive instead; see STORAGE.md)
+*.pdf
+*.tar.gz
+*.zip
+*.zst
+*.parquet
+data/large/

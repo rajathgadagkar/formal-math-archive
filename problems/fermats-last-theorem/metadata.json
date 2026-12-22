@@ -1,0 +1,14 @@
+{
+  "id": "fermats-last-theorem",
+  "title": "Fermat's Last Theorem",
+  "field": "Number Theory",
+  "year_posed": 1637,
+  "proposer": "Pierre de Fermat",
+  "math_status": "Proved",
+  "resolution_date": "1995-05-01",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.FermatsLastTheorem",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

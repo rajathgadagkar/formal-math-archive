@@ -1,0 +1,14 @@
+{
+  "id": "riemann-hypothesis",
+  "title": "Riemann Hypothesis",
+  "field": "Number Theory",
+  "year_posed": 1859,
+  "proposer": "Bernhard Riemann",
+  "math_status": "Proved",
+  "resolution_date": "2026-11-20",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.RiemannHypothesis",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}

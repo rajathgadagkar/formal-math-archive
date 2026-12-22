@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "last_updated": "2026-12-22",
+  "maintainer": "Rajath Gadagkar",
+  "problems": [
+    {
+      "id": "riemann-hypothesis",
+      "title": "Riemann Hypothesis",
+      "field": "Number Theory",
+      "year_posed": 1859,
+      "math_status": "Proved",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": true,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.RiemannHypothesis",
+      "summary": "All non-trivial zeros of the Riemann zeta function lie on the critical line Re(s) = 1/2. Complete Lean 4 formalization of RH and Dirichlet GRH released and multi-kernel verified in November 2026."
+    },
+    {
+      "id": "quasi-riemann-hypothesis",
+      "title": "Quasi-Riemann Hypothesis",
+      "field": "Number Theory",
+      "year_posed": 1914,
+      "math_status": "Proved",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": true,
+      "dossier_status": "Planned",
+      "summary": "Existence of a zero-free half-plane Re(s) > theta with 1/2 <= theta < 1 for zeta(s) and L-functions; explored as stepping-stone formalizations (e.g., theta = 7/8, 11/12) and now superseded by the full RH proof."
+    },
+    {
+      "id": "fermats-last-theorem",
+      "title": "Fermat's Last Theorem",
+      "field": "Number Theory",
+      "year_posed": 1637,
+      "math_status": "Proved",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": true,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.FermatsLastTheorem",
+      "summary": "No three positive integers a, b, c satisfy a^n + b^n = c^n for integer n > 2. Proved by Wiles & Taylor (1995); full end-to-end Lean 4 formalization completed in September 2026."
+    },
+    {
+      "id": "birch-swinnerton-dyer",
+      "title": "Birch and Swinnerton-Dyer Conjecture",
+      "field": "Number Theory",
+      "year_posed": 1965,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Relates the rank of an elliptic curve E(Q) to the order of vanishing of L(E, s) at s = 1. Rank-part proof and Lean 4 formalization claimed in December 2026; refined leading-coefficient formula and full peer review ongoing."
+    },
+    {
+      "id": "abc-conjecture",
+      "title": "abc Conjecture",
+      "field": "Number Theory",
+      "year_posed": 1985,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "In Progress",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "For coprime positive integers a + b = c, c is bounded by K_eps * rad(abc)^(1 + eps). Disputed 2012 claim; new December 2026 explicit-bound preprint with partial Lean 4 formalization currently under review."
+    },
+    {
+      "id": "collatz-conjecture",
+      "title": "Collatz Conjecture",
+      "field": "Number Theory",
+      "year_posed": 1937,
+      "math_status": "Open",
+      "lean_status": "Not Started",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Iterating n -> n/2 (even) and n -> 3n + 1 (odd) reaches 1 for every positive integer n. Remains open; best general result is Tao's 2019 almost-all bound."
+    },
+    {
+      "id": "jacobian-conjecture",
+      "title": "Jacobian Conjecture",
+      "field": "Algebraic Geometry",
+      "year_posed": 1939,
+      "math_status": "Partially Resolved",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": false,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.JacobianConjecture",
+      "summary": "Every polynomial map F : C^n -> C^n with non-zero constant Jacobian determinant has a polynomial inverse. Disproved for all n >= 3 via explicit C^3 counterexamples in July 2026; planar case (n = 2) remains open."
+    },
+    {
+      "id": "kothe-conjecture",
+      "title": "Köthe Conjecture",
+      "field": "Algebra",
+      "year_posed": 1930,
+      "math_status": "Open",
+      "lean_status": "Not Started",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "In any associative ring, if a ring has no nonzero nil two-sided ideals, then it has no nonzero nil one-sided ideals (equivalently, the sum of two nil left ideals is nil). Remains open."
+    },
+    {
+      "id": "sendov-conjecture",
+      "title": "Sendov's Conjecture",
+      "field": "Complex Analysis",
+      "year_posed": 1958,
+      "math_status": "Proved",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": true,
+      "dossier_status": "Planned",
+      "summary": "For a complex polynomial of degree >= 2 with all roots in the closed unit disk, every root has a critical point within distance 1. Proved and formalized in Lean 4 in August 2026."
+    },
+    {
+      "id": "cap-set-problem",
+      "title": "Cap Set Problem",
+      "field": "Combinatorics",
+      "year_posed": 1971,
+      "math_status": "Proved",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": true,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.CapSetProblem",
+      "summary": "Maximum size of a subset of F_3^n with no 3-term arithmetic progression is O(2.756^n). Proved via the slice-rank polynomial method by Ellenberg & Gijswijt (2016) and formally verified in Lean."
+    },
+    {
+      "id": "erdos-unit-distance",
+      "title": "Erdős Unit Distance Problem",
+      "field": "Discrete Geometry",
+      "year_posed": 1946,
+      "math_status": "Disproved",
+      "lean_status": "In Progress",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Conjectured O(n^(1 + C / log log n)) unit-distance pairs among n planar points. Disproved in May 2026 using infinite unramified towers of totally real number fields achieving n^(1 + delta); Lean 4 formalization underway."
+    },
+    {
+      "id": "borsuk-conjecture",
+      "title": "Borsuk's Conjecture",
+      "field": "Discrete Geometry",
+      "year_posed": 1933,
+      "math_status": "Disproved",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": true,
+      "dossier_status": "Planned",
+      "summary": "Can every bounded set in R^d be partitioned into d + 1 pieces of smaller diameter? Disproved for d >= 64 (Kahn-Kalai 1993; Bondarenko/Jenrich 2013); Discrete Borsuk Conjecture 3 counterexample formalized in Lean 4 (2026); d = 4 remains open."
+    },
+    {
+      "id": "poincare-conjecture",
+      "title": "Poincaré Conjecture",
+      "field": "Topology",
+      "year_posed": 1904,
+      "math_status": "Proved",
+      "lean_status": "In Progress",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Every simply connected, closed 3-manifold is homeomorphic to the 3-sphere S^3. Proved by Perelman (2002-2003) via Ricci flow with surgery; full Lean 4 formalization remains an active goal."
+    },
+    {
+      "id": "navier-stokes",
+      "title": "Navier–Stokes Existence and Smoothness",
+      "field": "Mathematical Physics",
+      "year_posed": 2000,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "In Progress",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Whether smooth solutions always exist for 3D incompressible Navier-Stokes equations. Finite-time blow-up for forced 3D flow claimed in September 2026 with partial Lean 4 formalization; under community review."
+    },
+    {
+      "id": "yang-mills-mass-gap",
+      "title": "Yang–Mills Existence and Mass Gap",
+      "field": "Mathematical Physics",
+      "year_posed": 2000,
+      "math_status": "Open",
+      "lean_status": "Not Started",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Prove that for any compact simple gauge group G, a non-trivial quantum Yang-Mills theory exists on R^4 and has a strictly positive mass gap. Open Millennium Prize Problem."
+    },
+    {
+      "id": "p-vs-np",
+      "title": "P vs NP",
+      "field": "Theoretical Computer Science",
+      "year_posed": 1971,
+      "math_status": "Open",
+      "lean_status": "Statement & Lemmas",
+      "external_lean_verified": false,
+      "dossier_status": "Complete",
+      "lean_module": "FormalMathArchive.Problems.PvsNP",
+      "summary": "Whether every decision problem whose solutions can be verified in polynomial time can also be solved in polynomial time. Flagship open Millennium Prize Problem."
+    },
+    {
+      "id": "exponential-time-hypothesis",
+      "title": "Exponential Time Hypothesis (ETH)",
+      "field": "Theoretical Computer Science",
+      "year_posed": 1999,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Conjectured that 3-SAT cannot be solved in sub-exponential 2^(o(n)) time. Deterministic 2^(o(n)) algorithms for 3-SAT and #3-SAT with Lean 4 formalizations claimed in October 2026; under active community review."
+    },
+    {
+      "id": "vp-vs-vnp",
+      "title": "VP vs VNP",
+      "field": "Theoretical Computer Science",
+      "year_posed": 1979,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": false,
+      "dossier_status": "Planned",
+      "summary": "Valiant's algebraic analogue of P vs NP asking whether the permanent has polynomial-size arithmetic circuits. Superpolynomial lower bounds (VP != VNP outside char 2) and Lean 4 formalizations claimed in November 2026; under review."
+    },
+    {
+      "id": "matrix-multiplication",
+      "title": "Matrix Multiplication Exponent (ω)",
+      "field": "Theoretical Computer Science",
+      "year_posed": 1969,
+      "math_status": "Claimed (Under Review)",
+      "lean_status": "External Lean 4 Available",
+      "external_lean_verified": true,
+      "dossier_status": "Planned",
+      "summary": "Determine the infimum exponent omega for multiplying n x n matrices. Matching lower-bound proof establishing omega = 9/4 for division-free arithmetic circuits over arbitrary fields released with Lean 4 verification in late 2026."
+    }
+  ]
+}

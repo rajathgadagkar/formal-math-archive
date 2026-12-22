@@ -1,0 +1,14 @@
+{
+  "id": "cap-set-problem",
+  "title": "Cap Set Problem",
+  "field": "Combinatorics",
+  "year_posed": 1971,
+  "proposer": "Giuseppe Pellegrino",
+  "math_status": "Proved",
+  "resolution_date": "2016-05-16",
+  "lean_status": "Statement & Lemmas",
+  "external_lean_verified": true,
+  "lean_module": "FormalMathArchive.Problems.CapSetProblem",
+  "axioms": ["propext", "Classical.choice", "Quot.sound"],
+  "external_artifacts": []
+}
