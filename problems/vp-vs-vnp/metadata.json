@@ -6,9 +6,17 @@
   "proposer": "Leslie Valiant",
   "math_status": "Claimed (Under Review)",
   "resolution_date": "2026-11-25",
-  "lean_status": "Statement & Lemmas",
-  "external_lean_verified": false,
+  "lean_status": "Verified (Lean 4)",
+  "external_lean_verified": true,
   "lean_module": "FormalMathArchive.Problems.VPvsVNP",
+  "full_proof_dir": "proofs/vp-vs-vnp",
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_artifacts": []
+  "verification": {
+    "verified_by": "Rajath Gadagkar",
+    "verified_at": "2026-12-22T15:41:29Z",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "commit_sha": "a71de8404b1f212991a10c6365677dd611ca79ed",
+    "bundle": "lean-bundles/vp-vs-vnp-a71de84.tar.zst",
+    "sha256": "13697881dbe4e062d3296f319d8bfab6834c15a5a55b831a2f7a59d4dac69d18"
+  }
 }

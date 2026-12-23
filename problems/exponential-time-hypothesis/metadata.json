@@ -6,9 +6,17 @@
   "proposer": "Russell Impagliazzo & Ramamohan Paturi",
   "math_status": "Claimed (Under Review)",
   "resolution_date": "2026-10-01",
-  "lean_status": "Statement & Lemmas",
-  "external_lean_verified": false,
+  "lean_status": "Verified (Lean 4)",
+  "external_lean_verified": true,
   "lean_module": "FormalMathArchive.Problems.ExponentialTimeHypothesis",
+  "full_proof_dir": "proofs/exponential-time-hypothesis",
   "axioms": ["propext", "Classical.choice", "Quot.sound"],
-  "external_artifacts": []
+  "verification": {
+    "verified_by": "Rajath Gadagkar",
+    "verified_at": "2026-12-22T16:33:59Z",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "commit_sha": "6bb031d7ecd6f25331359cd20e5d4333f389da9b",
+    "bundle": "lean-bundles/exponential-time-hypothesis-6bb031d.tar.zst",
+    "sha256": "94fb354dba602910d1c4f2a2e21d99672518337c7143f6598ccff992ccccae89"
+  }
 }

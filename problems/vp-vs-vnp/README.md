@@ -5,9 +5,10 @@
 | **Domain** | Theoretical Computer Science / Algebraic Complexity |
 | **Year Posed** | 1979 (Leslie Valiant) |
 | **Mathematical Status** | **Claimed (Under Review)** *($\mathrm{VP} \neq \mathrm{VNP}$ outside char $2$, November 2026)* |
-| **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations under review)* |
+| **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026 — 18,946 Lake jobs)* |
 | **Lean Module** | [`FormalMathArchive.Problems.VPvsVNP`](../../FormalMathArchive/Problems/VPvsVNP.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
+| **Artifacts** | [Proof Summary (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) · [**Full Lean 4 Proof (`proofs/vp-vs-vnp/`)**](../../proofs/vp-vs-vnp/) |
+| **Credits** | Conjecture: **Leslie Valiant** (1979); Separation proof & Lean 4 formalization: **Anthropic Formal Math team** (Nov 2026); Lean 4.37 toolchain maintenance & independent verification fork: **Kim Morrison** (`kim-em/vp-vnp`) |
 
 ---
 

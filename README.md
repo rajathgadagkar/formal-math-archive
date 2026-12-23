@@ -4,7 +4,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-v4.37.1-purple.svg)](lean-toolchain)
 [![Problems Tracked](https://img.shields.io/badge/Problems_Tracked-19-brightgreen.svg)](catalog/problems.json)
 [![Complete Dossiers](https://img.shields.io/badge/Complete_Dossiers-19%2F19-brightgreen.svg)](#problem-catalog-by-domain)
-[![Verified Lean 4](https://img.shields.io/badge/Independently_Verified_(Lean_4)-3%2F19-success.svg)](#problem-catalog-by-domain)
+[![Verified Lean 4](https://img.shields.io/badge/Independently_Verified_(Lean_4)-5%2F19-success.svg)](#problem-catalog-by-domain)
 
 An open, standalone library and verification archive of landmark problems and proofs across **Mathematics**, **Theoretical Computer Science**, **Mathematical Physics**, and the **Mathematical Sciences**—with a dedicated focus on both classical milestones and the historic wave of AI-assisted breakthroughs.
 
@@ -24,7 +24,7 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 | :--- | :---: |
 | **Total Problems Tracked** | **19** |
 | **Complete Dossiers (with CI-verified Lean 4 modules)** | **19 / 19** |
-| **Independently Verified Full Proofs (Lean 4 + Drive SHA-256)** | **3** *(Cap Set, Sendov, Discrete Borsuk)* |
+| **Independently Verified Full Proofs (Lean 4 + Drive SHA-256)** | **5** *(Cap Set, Sendov, Discrete Borsuk, VP vs VNP, ETH)* |
 | **Domains Covered** | **6** |
 | **Proved / Disproved / Partially Resolved** | **9** |
 | **Proof Claimed (Under Community Review)** | **6** |
@@ -81,8 +81,8 @@ Maintained by **Rajath Gadagkar**. Community contributions are warmly welcome—
 | Problem | Subfield | Posed | Mathematical Status | Repo Lean 4 Status | Dossier |
 | :--- | :--- | :-: | :--- | :--- | :-: |
 | [**P vs NP**](problems/p-vs-np/README.md) | Computational Complexity | 1971 | **Open** | `Statement & Lemmas` | [Read](problems/p-vs-np/README.md) · [Proof](problems/p-vs-np/proof.md) · [Audit](problems/p-vs-np/audit.md) · [PDF](problems/p-vs-np/proof.pdf) |
-| [**Exponential Time Hypothesis (ETH)**](problems/exponential-time-hypothesis/README.md) | Fine-Grained Complexity | 1999 | **Claimed (Under Review)** *(Refutation, Oct 2026)* | `Statement & Lemmas` | [Read](problems/exponential-time-hypothesis/README.md) · [Proof](problems/exponential-time-hypothesis/proof.md) · [Audit](problems/exponential-time-hypothesis/audit.md) · [PDF](problems/exponential-time-hypothesis/proof.pdf) |
-| [**VP vs VNP**](problems/vp-vs-vnp/README.md) | Algebraic Complexity | 1979 | **Claimed (Under Review)** *($\text{VP} \neq \text{VNP}$, Nov 2026)* | `Statement & Lemmas` | [Read](problems/vp-vs-vnp/README.md) · [Proof](problems/vp-vs-vnp/proof.md) · [Audit](problems/vp-vs-vnp/audit.md) · [PDF](problems/vp-vs-vnp/proof.pdf) |
+| [**Exponential Time Hypothesis (ETH)**](problems/exponential-time-hypothesis/README.md) | Fine-Grained Complexity | 1999 | **Claimed (Under Review)** *(Refutation, Oct 2026)* | **`Verified (Lean 4)`** | [Read](problems/exponential-time-hypothesis/README.md) · [Proof](problems/exponential-time-hypothesis/proof.md) · [Audit](problems/exponential-time-hypothesis/audit.md) · [PDF](problems/exponential-time-hypothesis/proof.pdf) · [**Lean**](proofs/exponential-time-hypothesis/) |
+| [**VP vs VNP**](problems/vp-vs-vnp/README.md) | Algebraic Complexity | 1979 | **Claimed (Under Review)** *($\text{VP} \neq \text{VNP}$, Nov 2026)* | **`Verified (Lean 4)`** | [Read](problems/vp-vs-vnp/README.md) · [Proof](problems/vp-vs-vnp/proof.md) · [Audit](problems/vp-vs-vnp/audit.md) · [PDF](problems/vp-vs-vnp/proof.pdf) · [**Lean**](proofs/vp-vs-vnp/) |
 | [**Matrix Multiplication Exponent ($\omega$)**](problems/matrix-multiplication/README.md) | Algebraic Complexity | 1969 | **Claimed (Under Review)** *($\omega = 9/4$, Late 2026)* | `Statement & Lemmas` *(Ext. Verified)* | [Read](problems/matrix-multiplication/README.md) · [Proof](problems/matrix-multiplication/proof.md) · [Audit](problems/matrix-multiplication/audit.md) · [PDF](problems/matrix-multiplication/proof.pdf) |
 
 ### Mathematical Physics (2)

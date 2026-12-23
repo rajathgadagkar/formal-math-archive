@@ -200,11 +200,11 @@
       "field": "Fine-Grained Complexity",
       "year_posed": 1999,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "Statement & Lemmas",
-      "external_lean_verified": false,
+      "lean_status": "Verified (Lean 4)",
+      "external_lean_verified": true,
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.ExponentialTimeHypothesis",
-      "summary": "Conjectured that 3-SAT cannot be solved in sub-exponential 2^(o(n)) time. Deterministic 2^(o(n)) algorithms for 3-SAT and #3-SAT with Lean 4 formalizations claimed in October 2026; under active community review."
+      "summary": "Conjectured that 3-SAT cannot be solved in sub-exponential 2^(o(n)) time. Deterministic 2^(o(n)) algorithm for k-SAT independently verified in Lean 4 (9,768 Lake jobs); full proof and paper archived in repo."
     },
     {
       "id": "vp-vs-vnp",
@@ -213,11 +213,11 @@
       "field": "Algebraic Complexity",
       "year_posed": 1979,
       "math_status": "Claimed (Under Review)",
-      "lean_status": "Statement & Lemmas",
-      "external_lean_verified": false,
+      "lean_status": "Verified (Lean 4)",
+      "external_lean_verified": true,
       "dossier_status": "Complete",
       "lean_module": "FormalMathArchive.Problems.VPvsVNP",
-      "summary": "Valiant's algebraic analogue of P vs NP asking whether the permanent has polynomial-size arithmetic circuits. Superpolynomial lower bounds (VP != VNP outside char 2) and Lean 4 formalizations claimed in November 2026; under review."
+      "summary": "Valiant's algebraic analogue of P vs NP asking whether the permanent has polynomial-size arithmetic circuits. Superpolynomial lower bound (VP != VNP) independently verified in Lean 4 (18,946 Lake jobs); full proof archived in repo."
     },
     {
       "id": "matrix-multiplication",

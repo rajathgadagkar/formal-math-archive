@@ -5,9 +5,10 @@
 | **Domain** | Theoretical Computer Science / Fine-Grained Complexity |
 | **Year Posed** | 1999 (Russell Impagliazzo & Ramamohan Paturi) |
 | **Mathematical Status** | **Claimed (Under Review)** *(Refutation claimed via $2^{o(n)}$ 3-SAT algorithms, October 2026)* |
-| **Repo Lean 4 Status** | `Statement & Lemmas` *(External Lean 4 formalizations under active community review)* |
+| **Repo Lean 4 Status** | **`Verified (Lean 4)`** *(Independently verified Dec 22, 2026 — 9,768 Lake jobs)* |
 | **Lean Module** | [`FormalMathArchive.Problems.ExponentialTimeHypothesis`](../../FormalMathArchive/Problems/ExponentialTimeHypothesis.lean) |
-| **Artifacts** | [Proof (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) |
+| **Artifacts** | [Proof Summary (`proof.md`)](proof.md) · [LaTeX (`proof.tex`)](proof.tex) · [Audit (`audit.md`)](audit.md) · [PDF (`proof.pdf`)](proof.pdf) · [**Full Paper (`paper.pdf`)**](../../proofs/exponential-time-hypothesis/paper.pdf) · [**Full Lean 4 Proof (`proofs/exponential-time-hypothesis/`)**](../../proofs/exponential-time-hypothesis/) |
+| **Credits** | Hypothesis: **Russell Impagliazzo & Ramamohan Paturi** (1999); $2^{o(n)}$ 3-SAT refutation paper & Lean 4 formalization: **Anthropic Formal Math team** (Oct 2026) |
 
 ---
 

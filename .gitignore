@@ -21,6 +21,7 @@ __pycache__/
 # Large external assets (store in Google Drive archive instead; see STORAGE.md)
 *.pdf
 !problems/*/proof.pdf
+!proofs/*/paper.pdf
 *.tar.gz
 *.zip
 *.zst
